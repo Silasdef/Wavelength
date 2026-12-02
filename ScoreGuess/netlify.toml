@@ -1,0 +1,15 @@
+# Site (client) hébergé sur Netlify. Le serveur temps réel est hébergé ailleurs (voir render.yaml).
+# À définir dans Netlify > Site configuration > Environment variables :
+#   VITE_SERVER_URL = https://<votre-service>.onrender.com
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+# Application monopage : les liens d'invitation /r/CODE renvoient vers index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

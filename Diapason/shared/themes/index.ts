@@ -9,12 +9,16 @@ import personnalites from './data/personnalites.ts';
 import cinema from './data/cinema.ts';
 import jeuxVideo from './data/jeux-video.ts';
 import lol from './data/lol.ts';
+import valorant from './data/valorant.ts';
+import rocketLeague from './data/rocket-league.ts';
+import minecraft from './data/minecraft.ts';
 import gaming from './data/gaming.ts';
 import nourriture from './data/nourriture.ts';
 import societe from './data/societe.ts';
 import culture from './data/culture.ts';
 import absurde from './data/absurde.ts';
 import quotidien from './data/quotidien.ts';
+import relations from './data/relations.ts';
 
 export { CATEGORIES, CATEGORY_IDS, getCategory } from './categories.ts';
 
@@ -23,12 +27,16 @@ const REGISTRY: Record<CategoryId, readonly ThemePair[]> = {
   cinema,
   'jeux-video': jeuxVideo,
   lol,
+  valorant,
+  'rocket-league': rocketLeague,
+  minecraft,
   gaming,
   nourriture,
   societe,
   culture,
   absurde,
   quotidien,
+  relations,
 };
 
 function slug(text: string): string {

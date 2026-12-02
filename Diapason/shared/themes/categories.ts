@@ -5,12 +5,16 @@ export const CATEGORIES: readonly Category[] = [
   { id: 'cinema', label: 'Cinéma & séries', emoji: '🎬' },
   { id: 'jeux-video', label: 'Jeux vidéo', emoji: '🎮' },
   { id: 'lol', label: 'League of Legends', emoji: '⚔️' },
+  { id: 'valorant', label: 'Valorant', emoji: '🎯' },
+  { id: 'rocket-league', label: 'Rocket League', emoji: '🚗' },
+  { id: 'minecraft', label: 'Minecraft', emoji: '⛏️' },
   { id: 'gaming', label: 'Gaming & e-sport', emoji: '🕹️' },
   { id: 'nourriture', label: 'Nourriture', emoji: '🍕' },
   { id: 'societe', label: 'Société', emoji: '🏛️' },
   { id: 'culture', label: 'Culture générale', emoji: '📚' },
   { id: 'absurde', label: 'Absurde & humour', emoji: '🦆' },
   { id: 'quotidien', label: 'Vie quotidienne', emoji: '☕' },
+  { id: 'relations', label: 'Amour & amitié', emoji: '💞' },
 ];
 
 export const CATEGORY_IDS: readonly CategoryId[] = CATEGORIES.map((c) => c.id);

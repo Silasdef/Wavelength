@@ -8,12 +8,16 @@ export type CategoryId =
   | 'cinema'
   | 'jeux-video'
   | 'lol'
+  | 'valorant'
+  | 'rocket-league'
+  | 'minecraft'
   | 'gaming'
   | 'nourriture'
   | 'societe'
   | 'culture'
   | 'absurde'
-  | 'quotidien';
+  | 'quotidien'
+  | 'relations';
 
 export interface Category {
   id: CategoryId;

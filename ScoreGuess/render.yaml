@@ -1,0 +1,17 @@
+# Serveur temps réel (Socket.IO) hébergé sur Render.
+services:
+  - type: web
+    name: scoreguess-server
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: node server/index.ts
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NODE_ENV
+        value: production
+      # Adresse du site Netlify, à renseigner après le déploiement Netlify
+      - key: CORS_ORIGIN
+        sync: false

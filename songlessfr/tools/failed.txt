@@ -1,0 +1,75 @@
+fr|Tonton David|Chacun sa route  # nomatch
+fr|Gilbert Montagné|Sous le soleil des tropiques  # nomatch
+fr|Bonnie Tyler & Kareen Antonn|Si demain... (Turn Around)  # nomatch
+fr|Bramsito|Losa  # nomatch
+fr|Roméo et Juliette|Les rois du monde  # nomatch
+fr|SDM|Ce soir  # nomatch
+fr|Werenoi|Guerrier  # nomatch
+fr|Aya Nakamura|Daddy chocolat  # nomatch
+fr|Werenoi|Mélanine  # nomatch
+fr|SDM|Ça a commencé  # nomatch
+fr|SCH|Bénef  # nomatch
+fr|Jul|Tibo  # nomatch
+fr|Franglish|Mon bébé  # nomatch
+fr|Franglish|Moula  # nomatch
+fr|Bekar|Pas les mêmes  # nomatch
+fr|RnBoi|Sabrina  # nomatch
+fr|Lacrim|Ah bon ?  # nomatch
+fr|Dystinct|Ya Salam  # nomatch
+fr|Pierre Garnier|Ce soir  # nomatch
+fr|Angèle|Pieds nus  # nomatch
+fr|Joé Dwèt Filé|Ma fwa  # nomatch
+fr|Marine|Ma mélodie  # nomatch
+fr|Jungeli|Ça va aller  # nomatch
+fr|Jok'Air|Kim Kardashian  # nomatch
+fr|Mister V|Bonne nuit  # nomatch
+fr|Damso|Tout donner  # nomatch
+fr|Maître Gims|Sapés comme jamais  # nomatch
+fr|Serge Gainsbourg|Aux armes et cætera  # nomatch
+fr|France Gall|Laisse tomber les filles  # nomatch
+fr|Michel Fugain|Chante la vie chante  # nomatch
+fr|Daniel Balavoine|SOS d'un terrien en détresse  # nomatch
+fr|Booba|Ouest Side  # nomatch
+fr|113|Princes de la ville  # nomatch
+fr|Soprano|Clandestine  # nomatch
+fr|Axel Bauer|Cargo de nuit  # nomatch
+fr|Patrick Sébastien|Le petit bonhomme en mousse  # nomatch
+fr|Bigflo & Oli|La vraie vie  # nomatch
+fr|Vald|Eurotrap  # nomatch
+fr|Ottawan|T'es OK  # nomatch
+fr|Laroche Valmont|T'as l'look coco  # nomatch
+fr|2Be3|Partir un jour  # nomatch
+fr|Amel Bent|Viens on s'aime  # nomatch
+fr|Franglish|Tu sais  # nomatch
+fr|MHD|Afro trap Part. 3 (Champions League)  # nomatch
+fr|Pierre Garnier|Ce qu'on était  # nomatch
+int|Elton John|Cold Heart  # nomatch
+int|Blur|Girls & Boys  # nomatch
+int|Bob Marley & The Wailers|Get Up, Stand Up  # nomatch
+int|Mumford & Sons|Little Lion Man  # nomatch
+int|Asaf Avidan|One Day / Reckoning Song  # nomatch
+fr|Bigflo & Oli|Coup de vieux  # nomatch
+fr|Naps|Les mêmes  # nomatch
+fr|Keen'V|Saint-Tropez  # nomatch
+fr|Djadja & Dinaz|On s'promet  # nomatch
+fr|Gradur|Sheguey Vara  # nomatch
+fr|Vitaa|Peter Pan  # nomatch
+fr|Dystinct|Ya Lili  # nomatch
+fr|Gazo|La Mélo est Gangx  # nomatch
+fr|Hamza|Fade Up  # nomatch
+int|Drake|Life Is Good  # nomatch
+int|Tyler, The Creator|EARFQUAKE  # nomatch
+int|Tyler, The Creator|See You Again  # nomatch
+int|Tyler, The Creator|NEW MAGIC WAND  # nomatch
+int|Rita Ora|Hot Right Now  # nomatch
+int|Marshmello|FRIENDS  # doublon
+int|J Balvin|X (EQUIS)  # nomatch
+int|Ozuna|Te Boté  # nomatch
+int|Ozuna|Hasta Que Dios Diga  # nomatch
+fr|Squeezie|Top 1  # nomatch
+fr|Emma Peters|Clandestina  # nomatch
+fr|Lilly Wood and the Prick|Prayer in C  # doublon
+fr|Ines Reg|Mets du sale  # nomatch
+fr|SCH|Bande organisée  # doublon
+fr|Vitaa & Slimane|Avant toi  # doublon
+fr|Rnboi|Panneau  # nomatch

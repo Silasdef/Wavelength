@@ -1,0 +1,3513 @@
+fr|Stromae|Alors on danse
+fr|Stromae|Papaoutai
+fr|Stromae|Formidable
+fr|Stromae|Tous les mêmes
+fr|Indila|Dernière danse
+fr|Zaz|Je veux
+fr|Angèle|Balance ton quoi
+fr|Angèle|Tout oublier
+fr|Édith Piaf|La vie en rose
+fr|Édith Piaf|Non, je ne regrette rien
+fr|Jacques Brel|Ne me quitte pas
+fr|Charles Aznavour|La bohème
+fr|Joe Dassin|Les Champs-Élysées
+fr|Joe Dassin|L'été indien
+fr|Serge Gainsbourg|La Javanaise
+fr|Johnny Hallyday|Allumer le feu
+fr|Céline Dion|Pour que tu m'aimes encore
+fr|Indochine|L'aventurier
+fr|Téléphone|Cendrillon
+fr|Noir Désir|Le vent nous portera
+fr|Louane|Jour 1
+fr|Kendji Girac|Andalouse
+fr|Vianney|Je m'en vais
+fr|Maître Gims|Sapés comme jamais
+fr|Gims|Bella
+fr|Aya Nakamura|Djadja
+fr|Aya Nakamura|Pookie
+fr|Jul|Tchikita
+fr|PNL|Au DD
+fr|Orelsan|La terre est ronde
+fr|Soprano|Cosmo
+fr|Bigflo & Oli|Dommage
+fr|Julien Doré|Le lac
+fr|Clara Luciani|La grenade
+fr|Mylène Farmer|Désenchantée
+fr|Michel Sardou|Les lacs du Connemara
+fr|Claude François|Alexandrie Alexandra
+fr|Dalida|Paroles, paroles
+fr|France Gall|Ella, elle l'a
+fr|Jean-Jacques Goldman|Encore un matin
+fr|Francis Cabrel|Je l'aime à mourir
+fr|Renaud|Mistral gagnant
+fr|Alain Souchon|Foule sentimentale
+fr|Patrick Bruel|Place des grands hommes
+fr|Les Rita Mitsouko|Marcia Baila
+fr|Niagara|Pendant que les champs brûlent
+fr|Calogero|En apesanteur
+fr|Louise Attaque|J't'emmène au vent
+fr|IAM|Je danse le mia
+fr|MC Solaar|Caroline
+fr|Diam's|La boulette
+fr|Sexion d'Assaut|Désolé
+fr|Amir|J'ai cherché
+fr|Zaho de Sagazan|La symphonie des éclairs
+fr|Christophe Maé|Il est où le bonheur
+fr|M. Pokora|Juste une photo de toi
+fr|Ninho|Lettre à une femme
+fr|Dadju|Reine
+fr|Damso|Macarena
+fr|Lomepal|Trop beau
+fr|Desireless|Voyage voyage
+fr|Superbus|Butterfly
+fr|Kyo|Le chemin
+fr|Shy'm|Et alors !
+fr|Alizée|Moi... Lolita
+fr|Vanessa Paradis|Joe le taxi
+fr|Michel Polnareff|On ira tous au paradis
+fr|Gilbert Bécaud|Et maintenant
+fr|Georges Brassens|Les copains d'abord
+fr|Yves Montand|Les feuilles mortes
+fr|Patricia Kaas|Mademoiselle chante le blues
+fr|Lara Fabian|Je t'aime
+fr|Garou|Seul
+fr|Gérald De Palmas|Sur la route
+fr|Magic System|Premier gaou
+fr|Tal|Le sens de la vie
+fr|Black M|Sur ma route
+fr|Nekfeu|On verra
+fr|Eddy de Pretto|Kid
+fr|Vitaa & Slimane|Ça va ça vient
+fr|Santa|Popcorn salé
+fr|Jain|Makeba
+fr|Christine and the Queens|Christine
+fr|Les Négresses Vertes|Voilà l'été
+fr|Daniel Balavoine|L'Aziza
+fr|Jean-Jacques Goldman|Je te donne
+fr|Mylène Farmer|Libertine
+fr|Grand Corps Malade|Mesdames
+fr|Pierre de Maere|Un jour je marierai un ange
+fr|Gazo|Die
+fr|Tiakola|Meuda
+fr|Indochine|J'ai demandé à la lune
+fr|Céline Dion|S'il suffisait d'aimer
+fr|Kids United|On écrit sur les murs
+int|Queen|Bohemian Rhapsody
+int|Michael Jackson|Billie Jean
+int|Michael Jackson|Beat It
+int|ABBA|Dancing Queen
+int|Nirvana|Smells Like Teen Spirit
+int|Toto|Africa
+int|a-ha|Take On Me
+int|Rick Astley|Never Gonna Give You Up
+int|Adele|Rolling in the Deep
+int|Ed Sheeran|Shape of You
+int|The Weeknd|Blinding Lights
+int|Dua Lipa|Levitating
+int|Billie Eilish|bad guy
+int|Daft Punk|Get Lucky
+int|Daft Punk|One More Time
+int|David Guetta|Titanium
+int|Avicii|Wake Me Up
+int|Coldplay|Viva la Vida
+int|Imagine Dragons|Believer
+int|Eminem|Lose Yourself
+int|Survivor|Eye of the Tiger
+int|Bon Jovi|Livin' on a Prayer
+int|AC/DC|Highway to Hell
+int|Guns N' Roses|Sweet Child O' Mine
+int|Oasis|Wonderwall
+int|Eagles|Hotel California
+int|Bee Gees|Stayin' Alive
+int|Gloria Gaynor|I Will Survive
+int|Whitney Houston|I Wanna Dance with Somebody
+int|Madonna|Like a Prayer
+int|Britney Spears|...Baby One More Time
+int|Beyoncé|Crazy in Love
+int|Rihanna|Umbrella
+int|Lady Gaga|Bad Romance
+int|Katy Perry|Firework
+int|Mark Ronson|Uptown Funk
+int|Pharrell Williams|Happy
+int|Luis Fonsi|Despacito
+int|Shakira|Hips Don't Lie
+int|Harry Styles|As It Was
+int|Taylor Swift|Shake It Off
+int|Miley Cyrus|Flowers
+int|Gotye|Somebody That I Used to Know
+int|The Killers|Mr. Brightside
+int|Red Hot Chili Peppers|Californication
+int|Arctic Monkeys|Do I Wanna Know?
+int|Linkin Park|In the End
+int|Gorillaz|Feel Good Inc.
+int|The Black Eyed Peas|I Gotta Feeling
+int|Kate Bush|Running Up That Hill
+int|Elton John|Rocket Man
+int|David Bowie|Heroes
+int|Bob Marley & The Wailers|Could You Be Loved
+int|Stevie Wonder|Superstition
+int|Earth, Wind & Fire|September
+int|Cyndi Lauper|Girls Just Want to Have Fun
+int|Europe|The Final Countdown
+int|Journey|Don't Stop Believin'
+int|Lewis Capaldi|Someone You Loved
+int|Olivia Rodrigo|drivers license
+int|Sia|Chandelier
+int|Sabrina Carpenter|Espresso
+int|OutKast|Hey Ya!
+int|Mariah Carey|All I Want for Christmas Is You
+int|The Beatles|Hey Jude
+int|Tones and I|Dance Monkey
+int|Post Malone|Circles
+int|Bruno Mars|Just the Way You Are
+fr|Stromae|Ta fête
+fr|Stromae|Santé
+fr|Stromae|L'enfer
+fr|Stromae|Carmen
+fr|Stromae|Ave Cesaria
+fr|Stromae|Te Quiero
+fr|Stromae|Quand c'est ?
+fr|Édith Piaf|L'hymne à l'amour
+fr|Édith Piaf|Milord
+fr|Édith Piaf|Padam padam
+fr|Édith Piaf|La foule
+fr|Édith Piaf|Mon légionnaire
+fr|Charles Aznavour|Emmenez-moi
+fr|Charles Aznavour|For me formidable
+fr|Charles Aznavour|Hier encore
+fr|Charles Aznavour|Mes emmerdes
+fr|Charles Aznavour|Comme ils disent
+fr|Charles Aznavour|La mamma
+fr|Jacques Brel|Amsterdam
+fr|Jacques Brel|Quand on n'a que l'amour
+fr|Jacques Brel|Le plat pays
+fr|Jacques Brel|Ces gens-là
+fr|Jacques Brel|La valse à mille temps
+fr|Jacques Brel|Les bonbons
+fr|Jacques Brel|Madeleine
+fr|Georges Brassens|La mauvaise réputation
+fr|Georges Brassens|Le gorille
+fr|Georges Brassens|Chanson pour l'Auvergnat
+fr|Serge Gainsbourg|Je t'aime... moi non plus
+fr|Serge Gainsbourg|Le poinçonneur des Lilas
+fr|Serge Gainsbourg|Initials B.B.
+fr|Serge Gainsbourg|Couleur café
+fr|Serge Gainsbourg|Bonnie and Clyde
+fr|Serge Gainsbourg|Comic Strip
+fr|Serge Gainsbourg|Aux armes et cætera
+fr|Serge Gainsbourg|Elisa
+fr|Jane Birkin|Ex-fan des sixties
+fr|Boris Vian|Le déserteur
+fr|Barbara|L'aigle noir
+fr|Barbara|Göttingen
+fr|Barbara|Dis, quand reviendras-tu ?
+fr|Barbara|Ma plus belle histoire d'amour
+fr|Léo Ferré|Avec le temps
+fr|Jean Ferrat|La montagne
+fr|Jean Ferrat|Que serais-je sans toi
+fr|Juliette Gréco|Déshabillez-moi
+fr|Henri Salvador|Syracuse
+fr|Henri Salvador|Jardin d'hiver
+fr|Bourvil|Salade de fruits
+fr|Yves Montand|À bicyclette
+fr|Charles Trenet|La mer
+fr|Charles Trenet|Douce France
+fr|Charles Trenet|Y'a d'la joie
+fr|Charles Trenet|Je chante
+fr|Dalida|Gigi l'amoroso
+fr|Dalida|Laissez-moi danser
+fr|Dalida|Il venait d'avoir 18 ans
+fr|Dalida|Bambino
+fr|Dalida|Salma ya salama
+fr|Dalida|Mourir sur scène
+fr|Dalida|Darla dirladada
+fr|Dalida|J'attendrai
+fr|Claude François|Comme d'habitude
+fr|Claude François|Le téléphone pleure
+fr|Claude François|Cette année-là
+fr|Claude François|Magnolias for Ever
+fr|Claude François|Belles ! Belles ! Belles !
+fr|Claude François|Le lundi au soleil
+fr|Claude François|Je vais à Rio
+fr|Claude François|Chanson populaire
+fr|Joe Dassin|Et si tu n'existais pas
+fr|Joe Dassin|À toi
+fr|Joe Dassin|Siffler sur la colline
+fr|Joe Dassin|Salut les amoureux
+fr|Joe Dassin|Dans les yeux d'Émilie
+fr|Joe Dassin|L'Amérique
+fr|Johnny Hallyday|Que je t'aime
+fr|Johnny Hallyday|Le pénitencier
+fr|Johnny Hallyday|Quelque chose de Tennessee
+fr|Johnny Hallyday|Je te promets
+fr|Johnny Hallyday|L'envie
+fr|Johnny Hallyday|Requiem pour un fou
+fr|Johnny Hallyday|Vivre pour le meilleur
+fr|Johnny Hallyday|Marie
+fr|Johnny Hallyday|Gabrielle
+fr|Johnny Hallyday|Noir c'est noir
+fr|Johnny Hallyday|Ma gueule
+fr|Sylvie Vartan|La plus belle pour aller danser
+fr|Sylvie Vartan|Comme un garçon
+fr|Françoise Hardy|Tous les garçons et les filles
+fr|Françoise Hardy|Le temps de l'amour
+fr|Françoise Hardy|Mon amie la rose
+fr|Françoise Hardy|Comment te dire adieu
+fr|Jacques Dutronc|Il est cinq heures, Paris s'éveille
+fr|Jacques Dutronc|Les cactus
+fr|Jacques Dutronc|Et moi, et moi, et moi
+fr|Jacques Dutronc|J'aime les filles
+fr|France Gall|Poupée de cire, poupée de son
+fr|France Gall|Résiste
+fr|France Gall|Il jouait du piano debout
+fr|France Gall|Évidemment
+fr|France Gall|Si maman si
+fr|France Gall|Laisse tomber les filles
+fr|France Gall|Babacar
+fr|France Gall|Musique
+fr|Michel Berger|Seras-tu là
+fr|Michel Berger|La groupie du pianiste
+fr|Michel Berger|Quelques mots d'amour
+fr|Michel Berger|Le paradis blanc
+fr|Michel Sardou|La maladie d'amour
+fr|Michel Sardou|Être une femme
+fr|Michel Sardou|En chantant
+fr|Michel Sardou|Je vais t'aimer
+fr|Michel Sardou|Le France
+fr|Michel Sardou|La java de Broadway
+fr|Michel Sardou|Les vieux mariés
+fr|Michel Sardou|Je vole
+fr|Michel Polnareff|Love Me, Please Love Me
+fr|Michel Polnareff|Lettre à France
+fr|Michel Polnareff|Holidays
+fr|Michel Polnareff|Goodbye Marylou
+fr|Michel Polnareff|Âme câline
+fr|Michel Polnareff|Qui a tué grand-maman
+fr|Michel Delpech|Pour un flirt
+fr|Michel Delpech|Le Loir-et-Cher
+fr|Michel Delpech|Que Marianne était jolie
+fr|Michel Delpech|Quand j'étais chanteur
+fr|Michel Delpech|Chez Laurette
+fr|Michel Fugain|Une belle histoire
+fr|Michel Fugain|Fais comme l'oiseau
+fr|Michel Fugain|Chante la vie chante
+fr|Gérard Lenorman|La ballade des gens heureux
+fr|Gérard Lenorman|Si j'étais président
+fr|Hervé Vilard|Capri c'est fini
+fr|Christophe|Aline
+fr|Christophe|Les mots bleus
+fr|Nino Ferrer|Le Sud
+fr|Nino Ferrer|Le téléfon
+fr|Nino Ferrer|Mirza
+fr|Julien Clerc|Ma préférence
+fr|Julien Clerc|Femmes... je vous aime
+fr|Julien Clerc|Ce n'est rien
+fr|Julien Clerc|Mélissa
+fr|Julien Clerc|Lili voulait aller danser
+fr|Julien Clerc|Fais-moi une place
+fr|Alain Souchon|Allô maman bobo
+fr|Alain Souchon|J'ai dix ans
+fr|Alain Souchon|La ballade de Jim
+fr|Alain Souchon|Ultra moderne solitude
+fr|Alain Souchon|Le baiser
+fr|Alain Souchon|Rame
+fr|Alain Souchon|Sous les jupes des filles
+fr|Alain Souchon|La vie ne vaut rien
+fr|Laurent Voulzy|Rockollection
+fr|Laurent Voulzy|Le pouvoir des fleurs
+fr|Laurent Voulzy|Belle-Île-en-Mer, Marie-Galante
+fr|Laurent Voulzy|Le soleil donne
+fr|Jean-Jacques Goldman|Quand la musique est bonne
+fr|Jean-Jacques Goldman|Envole-moi
+fr|Jean-Jacques Goldman|Comme toi
+fr|Jean-Jacques Goldman|Là-bas
+fr|Jean-Jacques Goldman|Il suffira d'un signe
+fr|Jean-Jacques Goldman|Je marche seul
+fr|Jean-Jacques Goldman|Pas toi
+fr|Jean-Jacques Goldman|Au bout de mes rêves
+fr|Jean-Jacques Goldman|Elle a fait un bébé toute seule
+fr|Fredericks Goldman Jones|Né en 17 à Leidenstadt
+fr|Fredericks Goldman Jones|À nos actes manqués
+fr|Francis Cabrel|Petite Marie
+fr|Francis Cabrel|L'encre de tes yeux
+fr|Francis Cabrel|La corrida
+fr|Francis Cabrel|Sarbacane
+fr|Renaud|Laisse béton
+fr|Renaud|Dans mon HLM
+fr|Renaud|Morgane de toi
+fr|Renaud|Manhattan-Kaboul
+fr|Renaud|Marche à l'ombre
+fr|Renaud|Mon beauf
+fr|Renaud|Hexagone
+fr|Renaud|Miss Maggie
+fr|Renaud|En cloque
+fr|Daniel Balavoine|Le chanteur
+fr|Daniel Balavoine|SOS d'un terrien en détresse
+fr|Daniel Balavoine|Tous les cris les S.O.S.
+fr|Daniel Balavoine|Vivre ou survivre
+fr|Daniel Balavoine|Mon fils ma bataille
+fr|Daniel Balavoine|Sauver l'amour
+fr|Daniel Balavoine|Quand on arrive en ville
+fr|Téléphone|Ça (c'est vraiment toi)
+fr|Téléphone|Un autre monde
+fr|Téléphone|New York avec toi
+fr|Téléphone|La bombe humaine
+fr|Téléphone|Hygiaphone
+fr|Téléphone|Argent trop cher
+fr|Jean-Louis Aubert|Voilà, c'est fini
+fr|Indochine|3e sexe
+fr|Indochine|Canary Bay
+fr|Indochine|Tes yeux noirs
+fr|Indochine|Trois nuits par semaine
+fr|Indochine|Nos célébrations
+fr|Indochine|Un été français
+fr|Noir Désir|Tostaky
+fr|Noir Désir|Aux sombres héros de l'amer
+fr|Noir Désir|L'homme pressé
+fr|Noir Désir|Un jour en France
+fr|Mylène Farmer|Pourvu qu'elles soient douces
+fr|Mylène Farmer|Sans contrefaçon
+fr|Mylène Farmer|Ainsi soit je
+fr|Mylène Farmer|XXL
+fr|Mylène Farmer|L'âme-stram-gram
+fr|Mylène Farmer|Sans logique
+fr|Mylène Farmer|C'est une belle journée
+fr|Mylène Farmer|Rêver
+fr|Les Rita Mitsouko|C'est comme ça
+fr|Les Rita Mitsouko|Andy
+fr|Étienne Daho|Week-end à Rome
+fr|Étienne Daho|Tombé pour la France
+fr|Étienne Daho|Le premier jour (du reste de ta vie)
+fr|Jeanne Mas|Toute première fois
+fr|Jeanne Mas|En rouge et noir
+fr|Images|Les démons de minuit
+fr|Gold|Capitaine abandonné
+fr|Gold|Plus près des étoiles
+fr|Début de Soirée|Nuit de folie
+fr|Peter et Sloane|Besoin de rien, envie de toi
+fr|Partenaire Particulier|Partenaire particulier
+fr|Jean-Pierre François|Je te survivrai
+fr|Philippe Lavil|Il tape sur des bambous
+fr|Gilbert Montagné|On va s'aimer
+fr|Lio|Banana split
+fr|Lio|Amoureux solitaires
+fr|Elsa|T'en va pas
+fr|Vanessa Paradis|Tandem
+fr|Vanessa Paradis|Marilyn & John
+fr|Vanessa Paradis|Divine idylle
+fr|Patrick Bruel|Casser la voix
+fr|Patrick Bruel|Alors regarde
+fr|Patrick Bruel|J'te l'dis quand même
+fr|Patrick Bruel|Qui a le droit
+fr|Patrick Bruel|Au café des délices
+fr|Pascal Obispo|Lucie
+fr|Pascal Obispo|Tombé pour elle
+fr|Pascal Obispo|Fan
+fr|Florent Pagny|Ma liberté de penser
+fr|Florent Pagny|Savoir aimer
+fr|Florent Pagny|Caruso
+fr|Florent Pagny|Si tu veux m'essayer
+fr|Florent Pagny|Et un jour une femme
+fr|Florent Pagny|N'importe quoi
+fr|Patricia Kaas|Mon mec à moi
+fr|Patricia Kaas|Il me dit que je suis belle
+fr|Céline Dion|On ne change pas
+fr|Céline Dion|Je sais pas
+fr|Céline Dion|Destin
+fr|Céline Dion|Sous le vent
+fr|Céline Dion|Tellement j'ai d'amour pour toi
+fr|Céline Dion|D'amour ou d'amitié
+fr|Céline Dion|Ziggy
+fr|Garou|Belle
+fr|Garou|Gitan
+fr|Bruno Pelletier|Le temps des cathédrales
+fr|Lara Fabian|Je suis malade
+fr|Lara Fabian|Immortelle
+fr|Lara Fabian|J'y crois encore
+fr|Natasha St-Pier|Tu trouveras
+fr|Hélène Ségara|Il y a trop de gens qui t'aiment
+fr|Hélène Ségara|Elle, tu l'aimes
+fr|Lorie|Près de moi
+fr|Lorie|Je serai (ta meilleure amie)
+fr|Alizée|J'en ai marre !
+fr|Jenifer|Au soleil
+fr|Jenifer|J'attends l'amour
+fr|Nolwenn Leroy|Cassé
+fr|Nolwenn Leroy|Tri Martolod
+fr|Lââm|Chanter pour ceux qui sont loin de chez eux
+fr|Ophélie Winter|Dieu m'a donné la foi
+fr|Larusso|Tu m'oublieras
+fr|Hélène Rollès|Je m'appelle Hélène
+fr|Corinne Hermès|Si la vie est cadeau
+fr|Pauline Ester|Oui je l'adore
+fr|Ilona Mitrecey|Un monde parfait
+fr|Tragédie|Hey oh
+fr|Yannick|Ces soirées-là
+fr|Alliance Ethnik|Respect
+fr|Allan Théo|Emmène-moi
+fr|Zebda|Tomber la chemise
+fr|Louise Attaque|Ton invitation
+fr|Louise Attaque|Léa
+fr|Matmatah|L'apologie
+fr|Tryo|Serre-moi
+fr|Tryo|Désolé pour hier soir
+fr|Raphaël|Caravane
+fr|Maxime Le Forestier|San Francisco
+fr|Maxime Le Forestier|Né quelque part
+fr|Cali|C'est quand le bonheur ?
+fr|Bénabar|Le dîner
+fr|Bénabar|L'effet papillon
+fr|Thomas Dutronc|J'aime plus Paris
+fr|Calogero|Face à la mer
+fr|Calogero|Si seulement je pouvais lui manquer
+fr|Calogero|Un jour au mauvais endroit
+fr|Calogero|Le portrait
+fr|Calogero|Les feux d'artifice
+fr|Corneille|Parce qu'on vient de loin
+fr|Christophe Willem|Double je
+fr|Christophe Willem|Jacques a dit
+fr|Grégoire|Toi + Moi
+fr|Emmanuel Moire|Le sourire
+fr|M. Pokora|Elle me contrôle
+fr|M. Pokora|Tombé
+fr|M. Pokora|Les planètes
+fr|M. Pokora|Si on disait
+fr|M. Pokora|Cette année-là
+fr|Amel Bent|Ma philosophie
+fr|Amel Bent|Où je vais
+fr|Diam's|DJ
+fr|Diam's|Jeune demoiselle
+fr|Diam's|Confessions nocturnes
+fr|Diam's|Ma France à moi
+fr|Booba|DKR
+fr|Booba|Pitbull
+fr|Booba|Validée
+fr|Booba|Ouest Side
+fr|Rohff|Qui est l'exemple ?
+fr|Kery James|Banlieusards
+fr|Suprême NTM|Ma Benz
+fr|Suprême NTM|Laisse pas traîner ton fils
+fr|Suprême NTM|Seine-Saint-Denis Style
+fr|Suprême NTM|Pose ton gun
+fr|IAM|Petit frère
+fr|IAM|L'école du micro d'argent
+fr|IAM|Demain c'est loin
+fr|IAM|Nés sous la même étoile
+fr|IAM|Elle donne son corps avant son nom
+fr|MC Solaar|Bouge de là
+fr|MC Solaar|Nouveau Western
+fr|MC Solaar|Victime de la mode
+fr|MC Solaar|Solaar pleure
+fr|Doc Gynéco|Né ici
+fr|Doc Gynéco|Nirvana
+fr|Doc Gynéco|Dans ma rue
+fr|113|Tonton du bled
+fr|113|Princes de la ville
+fr|Saïan Supa Crew|Angela
+fr|Disiz|J'pète les plombs
+fr|Sniper|Gravé dans la roche
+fr|Sniper|Brûle
+fr|Sexion d'Assaut|Avant qu'elle parte
+fr|Sexion d'Assaut|Wati by Night
+fr|Sexion d'Assaut|Ma direction
+fr|Sexion d'Assaut|Paris va bien
+fr|Gims|J'me tire
+fr|Gims|Est-ce que tu m'aimes ?
+fr|Gims|Zombie
+fr|Gims|Changer
+fr|Gims|Corazón
+fr|Gims|La même
+fr|Gims|Caméléon
+fr|Gims|Hola Señorita
+fr|Dadju|Jaloux
+fr|Dadju|Bob Marley
+fr|Dadju|Grand Bain
+fr|Dadju|Dieu merci
+fr|Soprano|Fresh Prince
+fr|Soprano|Mon précieux
+fr|Soprano|Clandestine
+fr|Soprano|À la bien
+fr|Soprano|Roule
+fr|Soprano|En feu
+fr|Soprano|Ninja
+fr|Black M|Je suis chez moi
+fr|Black M|Je garde le sourire
+fr|Black M|Comme moi
+fr|Kendji Girac|Color Gitano
+fr|Kendji Girac|Les yeux de la mama
+fr|Kendji Girac|Conmigo
+fr|Kendji Girac|Me quemo
+fr|Kendji Girac|Tiago
+fr|Kendji Girac|Cool
+fr|Louane|Avenir
+fr|Louane|Si t'étais là
+fr|Louane|On était beau
+fr|Louane|Maman
+fr|Louane|Jeune (j'ai envie)
+fr|Louane|Donne-moi ton cœur
+fr|Vianney|Pas là
+fr|Vianney|Moi aimer toi
+fr|Vianney|Beau-papa
+fr|Vianney|N'attendons pas
+fr|Joyce Jonathan|Ça ira
+fr|Claudio Capéo|Un homme debout
+fr|Claudio Capéo|Ma jolie
+fr|Slimane|Viens on s'aime
+fr|Slimane|Avant toi
+fr|Slimane|Mon amour
+fr|Vitaa|À fleur de toi
+fr|Vitaa|Je te le donne
+fr|Amir|On dirait
+fr|Amir|Longtemps
+fr|Christophe Maé|On s'attache
+fr|Christophe Maé|Belle demoiselle
+fr|Christophe Maé|Ça fait mal
+fr|Christophe Maé|Dingue dingue dingue
+fr|Christophe Maé|Mon p'tit gars
+fr|Christophe Maé|Tombé sous le charme
+fr|Zaz|On ira
+fr|Zaz|Éblouie par la nuit
+fr|Zaz|Les passants
+fr|Indila|Love Story
+fr|Indila|S.O.S
+fr|Indila|Tourner dans le vide
+fr|Indila|Ainsi bas la vida
+fr|Angèle|Bruxelles je t'aime
+fr|Angèle|La loi de Murphy
+fr|Angèle|Je veux tes yeux
+fr|Angèle|Ta reine
+fr|Angèle|Flou
+fr|Angèle|Oui ou non
+fr|Angèle|Démons
+fr|Clara Luciani|Le reste
+fr|Clara Luciani|Respire encore
+fr|Clara Luciani|La baie
+fr|Juliette Armanet|Le dernier jour du disco
+fr|Juliette Armanet|L'amour en solitaire
+fr|Juliette Armanet|Brûler le feu
+fr|Hoshi|Ta marinière
+fr|Hoshi|Il suffit d'y croire
+fr|Christine and the Queens|Saint Claude
+fr|Christine and the Queens|Paradis perdus
+fr|Julien Doré|Coco Câline
+fr|Julien Doré|Paris-Seychelles
+fr|Julien Doré|Porto-Vecchio
+fr|Zazie|Zen
+fr|Zazie|Je suis un homme
+fr|Zazie|Rue de la Paix
+fr|Zazie|J'envoie valser
+fr|Axel Bauer|Cargo de nuit
+fr|Axel Bauer|À ma place
+fr|Mickey 3D|Respire
+fr|Kyo|Dernière danse
+fr|Kyo|Je cours
+fr|Superbus|Lola
+fr|Superbus|Apprends-moi
+fr|Shy'm|Femme de couleur
+fr|Shy'm|Je sais
+fr|Sheryfa Luna|Il avait les mots
+fr|Tal|Pas toi
+fr|Tal|À l'international
+fr|Zaho|C'est chelou
+fr|Zaho|Je te promets
+fr|Sinsemilia|Tout le bonheur du monde
+fr|Patrick Sébastien|Les sardines
+fr|Patrick Sébastien|Le petit bonhomme en mousse
+fr|Les Forbans|Chante
+fr|Licence IV|Viens boire un p'tit coup à la maison
+fr|La Compagnie Créole|C'est bon pour le moral
+fr|La Compagnie Créole|Le bal masqué
+fr|La Compagnie Créole|Ça fait rire les oiseaux
+fr|Magic System|Magic in the Air
+fr|Magic System|Même pas fatigué !!!
+fr|Ridsa|Là c'est die
+fr|Keen'V|J'aimerais trop
+fr|Orelsan|Basique
+fr|Orelsan|Tout va bien
+fr|Orelsan|La quête
+fr|Orelsan|Défaite de famille
+fr|Orelsan|San
+fr|Orelsan|Paradis
+fr|Orelsan|Jour meilleur
+fr|Nekfeu|Égérie
+fr|Bigflo & Oli|Je suis
+fr|Bigflo & Oli|Plus tard
+fr|Bigflo & Oli|Demain
+fr|Bigflo & Oli|La vraie vie
+fr|Lomepal|Yeux disent
+fr|Roméo Elvis|Malade
+fr|Damso|Feu de bois
+fr|Jul|On m'appelle l'ovni
+fr|Jul|Mon bijou
+fr|Jul|J'oublie tout
+fr|13 Organisé|Bande organisée
+fr|SCH|A7
+fr|Naps|La kiffance
+fr|Niska|Réseaux
+fr|Niska|Commando
+fr|Niska|Médicament
+fr|Ninho|Jefe
+fr|Ninho|Maman ne le sait pas
+fr|Aya Nakamura|Copines
+fr|Aya Nakamura|Comportement
+fr|Aya Nakamura|Jolie nana
+fr|Aya Nakamura|Doudou
+fr|Aya Nakamura|Dégaine
+fr|Aya Nakamura|SMS
+fr|Wejdene|Anissa
+fr|Heuss L'enfoiré|Khapta
+fr|Soolking|Suavemente
+fr|Soolking|Liberté
+fr|Vald|Désaccordé
+fr|Vald|Eurotrap
+fr|Kaaris|Zoo
+fr|Kaaris|Tchoin
+fr|Marwa Loud|Bad boy
+fr|Santa|Recommence-moi
+fr|Joé Dwèt Filé|4 kampé
+fr|Suzane|SLT
+fr|Cœur de pirate|Comme des enfants
+fr|Bon Entendeur|Le temps est bon
+fr|Fréro Delavega|Le chant des sirènes
+fr|Boulevard des Airs|Bruxelles
+fr|Boulevard des Airs|Je me dis que toi aussi
+fr|Les Innocents|L'autre Finistère
+fr|Gérald De Palmas|J'en rêve encore
+fr|Hubert-Félix Thiéfaine|La fille du coupeur de joints
+fr|Alain Bashung|Osez Joséphine
+fr|Alain Bashung|Vertige de l'amour
+fr|Alain Bashung|Gaby oh Gaby
+fr|Alain Bashung|La nuit je mens
+fr|Jacques Higelin|Champagne
+fr|Jacques Higelin|Tombé du ciel
+fr|Daniel Guichard|Mon vieux
+fr|Serge Lama|Je suis malade
+fr|Serge Lama|Les p'tites femmes de Pigalle
+fr|Mike Brant|Laisse-moi t'aimer
+fr|Mike Brant|Qui saura
+fr|C. Jérôme|C'est moi
+fr|Frédéric François|Je t'aime à l'italienne
+fr|Sheila|L'école est finie
+fr|Sheila|Les rois mages
+fr|Claude Nougaro|Toulouse
+fr|Claude Nougaro|Armstrong
+fr|Petula Clark|Chariot
+fr|Mireille Mathieu|Mille colombes
+fr|Mireille Mathieu|La dernière valse
+fr|Nana Mouskouri|Plaisir d'amour
+fr|Enrico Macias|Les filles de mon pays
+fr|Adamo|Tombe la neige
+fr|Adamo|Inch'Allah
+fr|Hugues Aufray|Céline
+fr|Hugues Aufray|Santiano
+fr|Richard Anthony|J'entends siffler le train
+fr|Eddy Mitchell|Couleur menthe à l'eau
+fr|Eddy Mitchell|Pas de boogie woogie
+fr|Eddy Mitchell|Sur la route de Memphis
+fr|Eddy Mitchell|La dernière séance
+fr|Antoine|Les élucubrations
+fr|Pierre Perret|Lily
+fr|Pierre Perret|Le zizi
+fr|Pierre Perret|Les jolies colonies de vacances
+fr|Carlos|Big Bisou
+fr|Carlos|Rosalie
+fr|Annie Cordy|La bonne du curé
+fr|Annie Cordy|Tata Yoyo
+fr|Sacha Distel|Scoubidou
+fr|Gilbert Bécaud|Nathalie
+fr|Gilbert Bécaud|L'important c'est la rose
+fr|Gilbert Bécaud|Je reviens te chercher
+fr|Georges Moustaki|Le métèque
+fr|Michel Jonasz|Super Nana
+fr|Michel Jonasz|La boîte de jazz
+fr|Véronique Sanson|Amoureuse
+fr|Véronique Sanson|Chanson sur ma drôle de vie
+fr|Véronique Sanson|Ma révérence
+fr|William Sheller|Un homme heureux
+fr|Yves Duteil|Prendre un enfant
+fr|Maurane|Sur un prélude de Bach
+fr|Catherine Lara|La rockeuse de diamants
+fr|Bernard Lavilliers|On the road again
+fr|Trust|Antisocial
+fr|Niagara|J'ai vu
+fr|Niagara|L'amour à la plage
+fr|Jean-Luc Lahaye|Femme que j'aime
+fr|Plastic Bertrand|Ça plane pour moi
+fr|Ottawan|T'es OK
+fr|Patrick Coutin|J'aime regarder les filles
+fr|Rose Laurens|Africa
+fr|Bibie|Tout doucement
+fr|Cookie Dingler|Femme libérée
+fr|Laroche Valmont|T'as l'look coco
+fr|Gérard Blanc|Une autre histoire
+fr|Marc Lavoine|Elle a les yeux revolver
+fr|Marc Lavoine|Chère amie
+fr|Claude Dubois|Le blues du businessman
+fr|Fabienne Thibeault|Les uns contre les autres
+fr|Diane Tell|Si j'étais un homme
+fr|Isabelle Adjani|Pull marine
+fr|Roch Voisine|Hélène
+fr|2Be3|Partir un jour
+fr|L5|Toutes les femmes de ta vie
+fr|K-Maro|Femme like U
+fr|Khaled|Aïcha
+fr|Khaled|Didi
+fr|Khaled|C'est la vie
+fr|Rachid Taha|Ya Rayah
+fr|Khaled, Rachid Taha & Faudel|Abdel Kader
+fr|Grand Corps Malade|Saint-Denis
+fr|Saez|Jeune et con
+fr|Olivia Ruiz|J'traîne des pieds
+fr|Olivia Ruiz|La femme chocolat
+fr|BB Brunes|Dis-moi
+fr|Renan Luce|Les voisines
+fr|Therapie Taxi|Hit sale
+fr|Eddy de Pretto|Fête de trop
+fr|Alain Chamfort|Manureva
+fr|Daniel Lavoie|Ils s'aiment
+fr|Robert Charlebois|Je reviendrai à Montréal
+fr|Les Cowboys Fringants|Les étoiles filantes
+fr|Mika|Elle me dit
+fr|Yannick Noah|Saga Africa
+fr|Yannick Noah|Aux arbres citoyens
+fr|Yannick Noah|Simon Papa Tara
+fr|Tina Arena|Aller plus haut
+fr|Liane Foly|Au fur et à mesure
+fr|Daniel Lévi|L'envie d'aimer
+fr|-M-|Je dis aime
+fr|-M-|Mama Sam
+fr|-M-|Onde sensuelle
+fr|-M-|Machistador
+fr|Louis Chedid|Ainsi soit-il
+fr|Yelle|À cause des garçons
+fr|Kassav'|Zouk la sé sèl médikaman nou ni
+fr|Gims|Sapés comme jamais
+fr|Pierre Bachelet|Elle est d'ailleurs
+fr|Pierre Bachelet|Les corons
+fr|Jean-Jacques Goldman|Puisque tu pars
+fr|Les Enfoirés|La chanson des Restos
+fr|Henri Dès|La petite charlotte
+fr|Chantal Goya|Bécassine, c'est ma cousine
+fr|Dorothée|Hou ! La menteuse
+fr|Philippe Katerine|Louxor j'adore
+fr|Amel Bent|Viens on s'aime
+fr|Les Wampas|Manu Chao
+fr|Ben l'Oncle Soul|Soulman
+fr|Lacrim|Oh bah oui
+fr|Hatik|Angela
+fr|Tayc|N'y pense plus
+fr|Tayc|Le temps
+fr|Franglish|Tu sais
+fr|Naza|MMM
+fr|Keblack|Bazardée
+fr|MHD|Afro trap Part. 3 (Champions League)
+fr|L'Algérino|Les menottes
+fr|Zola|Amber
+fr|Pierre Garnier|Ce qu'on était
+fr|Héléna|Mauvais garçon
+fr|Videoclub|Amour plastique
+fr|Yseult|Corps
+fr|Barbara Pravi|Voilà
+fr|Mentissa|Et bam
+int|Queen|We Will Rock You
+int|Queen|We Are the Champions
+int|Queen|Don't Stop Me Now
+int|Queen|Another One Bites the Dust
+int|Queen|Radio Ga Ga
+int|Queen|I Want to Break Free
+int|Queen|Somebody to Love
+int|Queen|Under Pressure
+int|Queen|Killer Queen
+int|Queen|The Show Must Go On
+int|Queen|Crazy Little Thing Called Love
+int|Michael Jackson|Thriller
+int|Michael Jackson|Smooth Criminal
+int|Michael Jackson|Bad
+int|Michael Jackson|Black or White
+int|Michael Jackson|Man in the Mirror
+int|Michael Jackson|Don't Stop 'Til You Get Enough
+int|Michael Jackson|Rock with You
+int|Michael Jackson|They Don't Care About Us
+int|Michael Jackson|Remember the Time
+int|Michael Jackson|The Way You Make Me Feel
+int|Michael Jackson|Heal the World
+int|Michael Jackson|Earth Song
+int|ABBA|Mamma Mia
+int|ABBA|Gimme! Gimme! Gimme!
+int|ABBA|Waterloo
+int|ABBA|The Winner Takes It All
+int|ABBA|Take a Chance on Me
+int|ABBA|SOS
+int|ABBA|Money, Money, Money
+int|ABBA|Super Trouper
+int|ABBA|Fernando
+int|ABBA|Chiquitita
+int|ABBA|Voulez-Vous
+int|ABBA|Lay All Your Love on Me
+int|The Beatles|Let It Be
+int|The Beatles|Yesterday
+int|The Beatles|Here Comes the Sun
+int|The Beatles|Come Together
+int|The Beatles|Help!
+int|The Beatles|Twist and Shout
+int|The Beatles|Yellow Submarine
+int|The Beatles|All You Need Is Love
+int|The Beatles|Something
+int|The Beatles|Ob-La-Di, Ob-La-Da
+int|The Beatles|I Want to Hold Your Hand
+int|The Beatles|Penny Lane
+int|The Beatles|Eleanor Rigby
+int|The Rolling Stones|(I Can't Get No) Satisfaction
+int|The Rolling Stones|Paint It Black
+int|The Rolling Stones|Sympathy for the Devil
+int|The Rolling Stones|Angie
+int|The Rolling Stones|Start Me Up
+int|The Rolling Stones|Gimme Shelter
+int|Elvis Presley|Jailhouse Rock
+int|Elvis Presley|Can't Help Falling in Love
+int|Elvis Presley|Suspicious Minds
+int|Elvis Presley|Hound Dog
+int|Elvis Presley|Love Me Tender
+int|Chuck Berry|Johnny B. Goode
+int|Bill Haley & His Comets|Rock Around the Clock
+int|Ray Charles|Hit the Road Jack
+int|Ray Charles|Georgia on My Mind
+int|Frank Sinatra|My Way
+int|Frank Sinatra|Fly Me to the Moon
+int|Frank Sinatra|Theme from New York, New York
+int|Frank Sinatra|Strangers in the Night
+int|Dean Martin|That's Amore
+int|Louis Armstrong|What a Wonderful World
+int|Nina Simone|Feeling Good
+int|Nina Simone|My Baby Just Cares for Me
+int|Etta James|At Last
+int|Aretha Franklin|Respect
+int|Aretha Franklin|Think
+int|Aretha Franklin|I Say a Little Prayer
+int|Otis Redding|(Sittin' On) The Dock of the Bay
+int|Marvin Gaye|Ain't No Mountain High Enough
+int|Marvin Gaye|Sexual Healing
+int|Marvin Gaye|Let's Get It On
+int|Marvin Gaye|I Heard It Through the Grapevine
+int|Ben E. King|Stand by Me
+int|The Temptations|My Girl
+int|The Supremes|You Can't Hurry Love
+int|James Brown|I Got You (I Feel Good)
+int|James Brown|Get Up (I Feel Like Being a) Sex Machine
+int|Stevie Wonder|Isn't She Lovely
+int|Stevie Wonder|Sir Duke
+int|Stevie Wonder|I Just Called to Say I Love You
+int|The Jackson 5|I Want You Back
+int|The Jackson 5|ABC
+int|Simon & Garfunkel|The Sound of Silence
+int|Simon & Garfunkel|Mrs. Robinson
+int|Simon & Garfunkel|Bridge over Troubled Water
+int|Bob Dylan|Like a Rolling Stone
+int|Bob Dylan|Knockin' on Heaven's Door
+int|Bob Dylan|Blowin' in the Wind
+int|The Beach Boys|Good Vibrations
+int|The Beach Boys|Wouldn't It Be Nice
+int|The Beach Boys|Kokomo
+int|The Doors|Light My Fire
+int|The Doors|Riders on the Storm
+int|The Doors|Break On Through (To the Other Side)
+int|Jimi Hendrix|Purple Haze
+int|Jimi Hendrix|Hey Joe
+int|Jimi Hendrix|All Along the Watchtower
+int|Janis Joplin|Piece of My Heart
+int|Creedence Clearwater Revival|Fortunate Son
+int|Creedence Clearwater Revival|Have You Ever Seen the Rain
+int|Creedence Clearwater Revival|Proud Mary
+int|Creedence Clearwater Revival|Bad Moon Rising
+int|The Animals|The House of the Rising Sun
+int|The Kinks|You Really Got Me
+int|The Who|Baba O'Riley
+int|The Who|My Generation
+int|Led Zeppelin|Stairway to Heaven
+int|Led Zeppelin|Whole Lotta Love
+int|Led Zeppelin|Immigrant Song
+int|Led Zeppelin|Kashmir
+int|Pink Floyd|Another Brick in the Wall, Pt. 2
+int|Pink Floyd|Wish You Were Here
+int|Pink Floyd|Money
+int|Pink Floyd|Comfortably Numb
+int|Deep Purple|Smoke on the Water
+int|Black Sabbath|Paranoid
+int|Black Sabbath|Iron Man
+int|The Police|Every Breath You Take
+int|The Police|Roxanne
+int|The Police|Message in a Bottle
+int|Sting|Englishman in New York
+int|Sting|Shape of My Heart
+int|Sting|Desert Rose
+int|Dire Straits|Sultans of Swing
+int|Dire Straits|Money for Nothing
+int|Dire Straits|Walk of Life
+int|Dire Straits|Brothers in Arms
+int|Fleetwood Mac|Dreams
+int|Fleetwood Mac|Go Your Own Way
+int|Fleetwood Mac|Everywhere
+int|Fleetwood Mac|The Chain
+int|Fleetwood Mac|Landslide
+int|Lynyrd Skynyrd|Sweet Home Alabama
+int|Lynyrd Skynyrd|Free Bird
+int|ZZ Top|Sharp Dressed Man
+int|ZZ Top|La Grange
+int|AC/DC|Back in Black
+int|AC/DC|Thunderstruck
+int|AC/DC|You Shook Me All Night Long
+int|AC/DC|T.N.T.
+int|AC/DC|Hells Bells
+int|Bon Jovi|It's My Life
+int|Bon Jovi|You Give Love a Bad Name
+int|Bon Jovi|Always
+int|Bon Jovi|Wanted Dead or Alive
+int|Guns N' Roses|Welcome to the Jungle
+int|Guns N' Roses|November Rain
+int|Guns N' Roses|Paradise City
+int|Guns N' Roses|Knockin' on Heaven's Door
+int|Guns N' Roses|Don't Cry
+int|Aerosmith|Dream On
+int|Aerosmith|I Don't Want to Miss a Thing
+int|Aerosmith|Walk This Way
+int|Aerosmith|Crazy
+int|Def Leppard|Pour Some Sugar on Me
+int|Van Halen|Jump
+int|Kiss|I Was Made for Lovin' You
+int|Scorpions|Wind of Change
+int|Scorpions|Still Loving You
+int|Scorpions|Rock You Like a Hurricane
+int|Metallica|Enter Sandman
+int|Metallica|Nothing Else Matters
+int|Metallica|Master of Puppets
+int|Metallica|One
+int|Metallica|The Unforgiven
+int|Iron Maiden|The Trooper
+int|Iron Maiden|Run to the Hills
+int|Iron Maiden|Fear of the Dark
+int|Ozzy Osbourne|Crazy Train
+int|Motörhead|Ace of Spades
+int|Bonnie Tyler|Total Eclipse of the Heart
+int|Bonnie Tyler|It's a Heartache
+int|Bonnie Tyler|Holding Out for a Hero
+int|Meat Loaf|I'd Do Anything for Love (But I Won't Do That)
+int|Bruce Springsteen|Born in the U.S.A.
+int|Bruce Springsteen|Dancing in the Dark
+int|Bruce Springsteen|Streets of Philadelphia
+int|Bruce Springsteen|Born to Run
+int|Billy Joel|Piano Man
+int|Billy Joel|Uptown Girl
+int|Billy Joel|We Didn't Start the Fire
+int|Elton John|Your Song
+int|Elton John|I'm Still Standing
+int|Elton John|Tiny Dancer
+int|Elton John|Sacrifice
+int|Elton John|Can You Feel the Love Tonight
+int|Elton John|Don't Go Breaking My Heart
+int|Elton John|Crocodile Rock
+int|Elton John|Goodbye Yellow Brick Road
+int|Elton John|Cold Heart
+int|David Bowie|Space Oddity
+int|David Bowie|Let's Dance
+int|David Bowie|Starman
+int|David Bowie|Life on Mars?
+int|David Bowie|Changes
+int|David Bowie|Ashes to Ashes
+int|David Bowie|Rebel Rebel
+int|Phil Collins|In the Air Tonight
+int|Phil Collins|Another Day in Paradise
+int|Phil Collins|You Can't Hurry Love
+int|Genesis|Invisible Touch
+int|Genesis|Land of Confusion
+int|Genesis|I Can't Dance
+int|Peter Gabriel|Sledgehammer
+int|Tina Turner|What's Love Got to Do with It
+int|Tina Turner|The Best
+int|Tina Turner|We Don't Need Another Hero
+int|Cher|Believe
+int|Cher|If I Could Turn Back Time
+int|Madonna|Material Girl
+int|Madonna|Vogue
+int|Madonna|Papa Don't Preach
+int|Madonna|La Isla Bonita
+int|Madonna|Like a Virgin
+int|Madonna|Into the Groove
+int|Madonna|Hung Up
+int|Madonna|Frozen
+int|Madonna|Music
+int|Madonna|Holiday
+int|Prince|Purple Rain
+int|Prince|When Doves Cry
+int|Prince|Kiss
+int|Prince|1999
+int|Whitney Houston|I Will Always Love You
+int|Whitney Houston|Greatest Love of All
+int|Whitney Houston|How Will I Know
+int|Whitney Houston|I'm Every Woman
+int|Whitney Houston|One Moment in Time
+int|Mariah Carey|Hero
+int|Mariah Carey|Fantasy
+int|Mariah Carey|We Belong Together
+int|Mariah Carey|Without You
+int|Celine Dion|My Heart Will Go On
+int|Celine Dion|The Power of Love
+int|Celine Dion|It's All Coming Back to Me Now
+int|Celine Dion|Because You Loved Me
+int|Cyndi Lauper|Time After Time
+int|Cyndi Lauper|True Colors
+int|Kim Wilde|Kids in America
+int|Kim Wilde|You Keep Me Hangin' On
+int|Kim Wilde|Cambodia
+int|Wham!|Wake Me Up Before You Go-Go
+int|Wham!|Last Christmas
+int|George Michael|Careless Whisper
+int|George Michael|Faith
+int|George Michael|Freedom! '90
+int|George Michael|Father Figure
+int|Duran Duran|Hungry Like the Wolf
+int|Duran Duran|Rio
+int|Duran Duran|Ordinary World
+int|Depeche Mode|Enjoy the Silence
+int|Depeche Mode|Personal Jesus
+int|Depeche Mode|Just Can't Get Enough
+int|Depeche Mode|Never Let Me Down Again
+int|Depeche Mode|Policy of Truth
+int|The Cure|Boys Don't Cry
+int|The Cure|Friday I'm in Love
+int|The Cure|Lullaby
+int|The Cure|Just Like Heaven
+int|The Cure|Close to Me
+int|New Order|Blue Monday
+int|New Order|Bizarre Love Triangle
+int|Joy Division|Love Will Tear Us Apart
+int|Tears for Fears|Everybody Wants to Rule the World
+int|Tears for Fears|Shout
+int|Tears for Fears|Mad World
+int|Eurythmics|Sweet Dreams (Are Made of This)
+int|Eurythmics|There Must Be an Angel (Playing with My Heart)
+int|Soft Cell|Tainted Love
+int|The Human League|Don't You Want Me
+int|Simple Minds|Don't You (Forget About Me)
+int|U2|With or Without You
+int|U2|One
+int|U2|Sunday Bloody Sunday
+int|U2|Beautiful Day
+int|U2|I Still Haven't Found What I'm Looking For
+int|U2|Pride (In the Name of Love)
+int|U2|Where the Streets Have No Name
+int|U2|Vertigo
+int|Bryan Adams|Summer of '69
+int|Bryan Adams|(Everything I Do) I Do It for You
+int|Bryan Adams|Heaven
+int|Roxette|It Must Have Been Love
+int|Roxette|Listen to Your Heart
+int|Roxette|The Look
+int|Roxette|Joyride
+int|a-ha|The Sun Always Shines on T.V.
+int|Pet Shop Boys|West End Girls
+int|Pet Shop Boys|It's a Sin
+int|Pet Shop Boys|Go West
+int|Erasure|A Little Respect
+int|Bronski Beat|Smalltown Boy
+int|Frankie Goes to Hollywood|Relax
+int|Spandau Ballet|True
+int|Culture Club|Karma Chameleon
+int|Dexys Midnight Runners|Come On Eileen
+int|Men at Work|Down Under
+int|INXS|Need You Tonight
+int|INXS|Never Tear Us Apart
+int|Talking Heads|Psycho Killer
+int|Talking Heads|Once in a Lifetime
+int|Blondie|Heart of Glass
+int|Blondie|Call Me
+int|Blondie|One Way or Another
+int|Blondie|Maria
+int|The Clash|Should I Stay or Should I Go
+int|The Clash|London Calling
+int|Sex Pistols|Anarchy in the U.K.
+int|Ramones|Blitzkrieg Bop
+int|Billy Idol|White Wedding
+int|Billy Idol|Rebel Yell
+int|Toto|Hold the Line
+int|Toto|Rosanna
+int|Foreigner|I Want to Know What Love Is
+int|Boston|More Than a Feeling
+int|Kansas|Carry On Wayward Son
+int|Kansas|Dust in the Wind
+int|Daryl Hall & John Oates|You Make My Dreams
+int|Lionel Richie|Hello
+int|Lionel Richie|All Night Long (All Night)
+int|Lionel Richie|Say You, Say Me
+int|Kool & The Gang|Celebration
+int|Kool & The Gang|Get Down On It
+int|Kool & The Gang|Cherish
+int|Earth, Wind & Fire|Let's Groove
+int|Earth, Wind & Fire|Boogie Wonderland
+int|CHIC|Le Freak
+int|CHIC|Good Times
+int|Donna Summer|I Feel Love
+int|Donna Summer|Hot Stuff
+int|Donna Summer|Bad Girls
+int|Boney M.|Rasputin
+int|Boney M.|Daddy Cool
+int|Boney M.|Rivers of Babylon
+int|Boney M.|Sunny
+int|Boney M.|Ma Baker
+int|Village People|Y.M.C.A.
+int|Village People|In the Navy
+int|Village People|Macho Man
+int|Bee Gees|How Deep Is Your Love
+int|Bee Gees|Night Fever
+int|Bee Gees|Tragedy
+int|Bee Gees|You Should Be Dancing
+int|Diana Ross|Upside Down
+int|Diana Ross|I'm Coming Out
+int|Sister Sledge|We Are Family
+int|Irene Cara|Flashdance... What a Feeling
+int|Irene Cara|Fame
+int|Kenny Loggins|Footloose
+int|Kenny Loggins|Danger Zone
+int|Berlin|Take My Breath Away
+int|Starship|Nothing's Gonna Stop Us Now
+int|Starship|We Built This City
+int|Rick Astley|Together Forever
+int|Bananarama|Venus
+int|Dead or Alive|You Spin Me Round (Like a Record)
+int|Baltimora|Tarzan Boy
+int|Opus|Live Is Life
+int|Falco|Rock Me Amadeus
+int|Falco|Der Kommissar
+int|Nena|99 Luftballons
+int|Laura Branigan|Gloria
+int|Laura Branigan|Self Control
+int|Gazebo|I Like Chopin
+int|Ryan Paris|Dolce Vita
+int|Modern Talking|You're My Heart, You're My Soul
+int|Modern Talking|Cheri, Cheri Lady
+int|Modern Talking|Brother Louie
+int|Sabrina|Boys (Summertime Love)
+int|Righeira|Vamos a la playa
+int|Umberto Tozzi|Ti amo
+int|Umberto Tozzi|Gloria
+int|Eros Ramazzotti|Più bella cosa
+int|Eros Ramazzotti|Se bastasse una canzone
+int|Laura Pausini|La solitudine
+int|Toto Cutugno|L'italiano
+int|Gipsy Kings|Bamboléo
+int|Gipsy Kings|Volare
+int|Gipsy Kings|Djobi Djoba
+int|Los Del Rio|Macarena
+int|Lou Bega|Mambo No. 5 (A Little Bit Of...)
+int|Las Ketchup|The Ketchup Song (Aserejé)
+int|Ricky Martin|Livin' la Vida Loca
+int|Ricky Martin|The Cup of Life
+int|Ricky Martin|María
+int|Enrique Iglesias|Bailando
+int|Enrique Iglesias|Hero
+int|Enrique Iglesias|Escape
+int|Shakira|Whenever, Wherever
+int|Shakira|Waka Waka (This Time for Africa)
+int|Shakira|La Tortura
+int|Shakira|Underneath Your Clothes
+int|Shakira|She Wolf
+int|Shakira|Chantaje
+int|Jennifer Lopez|On the Floor
+int|Jennifer Lopez|Waiting for Tonight
+int|Jennifer Lopez|Let's Get Loud
+int|Daddy Yankee|Gasolina
+int|Don Omar|Danza Kuduro
+int|Bad Bunny|Tití Me Preguntó
+int|Bad Bunny|Me Porto Bonito
+int|Bad Bunny|Callaita
+int|Bad Bunny|DtMF
+int|J Balvin|Mi Gente
+int|Rosalía|Despechá
+int|Rosalía|Malamente
+int|Camila Cabello|Havana
+int|Camila Cabello|Never Be the Same
+int|Karol G|Tusa
+int|Karol G|Provenza
+int|Nirvana|Come as You Are
+int|Nirvana|Lithium
+int|Nirvana|Heart-Shaped Box
+int|Pearl Jam|Alive
+int|Pearl Jam|Black
+int|Soundgarden|Black Hole Sun
+int|The Smashing Pumpkins|1979
+int|The Smashing Pumpkins|Bullet with Butterfly Wings
+int|R.E.M.|Losing My Religion
+int|R.E.M.|Everybody Hurts
+int|R.E.M.|Man on the Moon
+int|R.E.M.|Shiny Happy People
+int|Radiohead|Creep
+int|Radiohead|Karma Police
+int|Radiohead|No Surprises
+int|Radiohead|Paranoid Android
+int|Radiohead|High and Dry
+int|Oasis|Don't Look Back in Anger
+int|Oasis|Champagne Supernova
+int|Oasis|Stop Crying Your Heart Out
+int|Oasis|Live Forever
+int|Blur|Song 2
+int|Blur|Girls & Boys
+int|Blur|Parklife
+int|Blur|Coffee & TV
+int|Pulp|Common People
+int|The Verve|Bitter Sweet Symphony
+int|The Cranberries|Zombie
+int|The Cranberries|Linger
+int|The Cranberries|Dreams
+int|The Cranberries|Ode to My Family
+int|Alanis Morissette|Ironic
+int|Alanis Morissette|You Oughta Know
+int|No Doubt|Don't Speak
+int|No Doubt|Just a Girl
+int|Red Hot Chili Peppers|Under the Bridge
+int|Red Hot Chili Peppers|Scar Tissue
+int|Red Hot Chili Peppers|Can't Stop
+int|Red Hot Chili Peppers|Otherside
+int|Red Hot Chili Peppers|Give It Away
+int|Red Hot Chili Peppers|Snow (Hey Oh)
+int|Red Hot Chili Peppers|By the Way
+int|Red Hot Chili Peppers|Dani California
+int|Green Day|Basket Case
+int|Green Day|Boulevard of Broken Dreams
+int|Green Day|American Idiot
+int|Green Day|Wake Me Up When September Ends
+int|Green Day|Good Riddance (Time of Your Life)
+int|Green Day|21 Guns
+int|The Offspring|Self Esteem
+int|The Offspring|Pretty Fly (for a White Guy)
+int|The Offspring|The Kids Aren't Alright
+int|The Offspring|Want You Bad
+int|blink-182|All the Small Things
+int|blink-182|What's My Age Again?
+int|blink-182|I Miss You
+int|Sum 41|In Too Deep
+int|Sum 41|Fat Lip
+int|Linkin Park|Numb
+int|Linkin Park|Crawling
+int|Linkin Park|What I've Done
+int|Linkin Park|Faint
+int|Linkin Park|Somewhere I Belong
+int|Linkin Park|Breaking the Habit
+int|Linkin Park|New Divide
+int|Linkin Park|Bleed It Out
+int|Limp Bizkit|Rollin' (Air Raid Vehicle)
+int|Limp Bizkit|My Way
+int|Limp Bizkit|Behind Blue Eyes
+int|System of a Down|Chop Suey!
+int|System of a Down|Toxicity
+int|System of a Down|Aerials
+int|Rage Against the Machine|Killing in the Name
+int|Rage Against the Machine|Bulls on Parade
+int|Korn|Freak on a Leash
+int|Evanescence|Bring Me to Life
+int|Evanescence|My Immortal
+int|Muse|Hysteria
+int|Muse|Supermassive Black Hole
+int|Muse|Uprising
+int|Muse|Starlight
+int|Muse|Plug In Baby
+int|Muse|Time Is Running Out
+int|Placebo|Every You Every Me
+int|Placebo|Pure Morning
+int|Placebo|Song to Say Goodbye
+int|Foo Fighters|Everlong
+int|Foo Fighters|The Pretender
+int|Foo Fighters|Learn to Fly
+int|Foo Fighters|Best of You
+int|Foo Fighters|My Hero
+int|Foo Fighters|Times Like These
+int|Queens of the Stone Age|No One Knows
+int|Queens of the Stone Age|Go with the Flow
+int|The White Stripes|Seven Nation Army
+int|The Strokes|Last Nite
+int|The Strokes|Reptilia
+int|Franz Ferdinand|Take Me Out
+int|Kaiser Chiefs|Ruby
+int|Kaiser Chiefs|I Predict a Riot
+int|The Killers|Somebody Told Me
+int|The Killers|Human
+int|The Killers|When You Were Young
+int|Arctic Monkeys|I Bet You Look Good on the Dancefloor
+int|Arctic Monkeys|505
+int|Arctic Monkeys|R U Mine?
+int|Arctic Monkeys|Fluorescent Adolescent
+int|Arctic Monkeys|Why'd You Only Call Me When You're High?
+int|Kings of Leon|Sex on Fire
+int|Kings of Leon|Use Somebody
+int|The Black Keys|Lonely Boy
+int|MGMT|Kids
+int|MGMT|Electric Feel
+int|MGMT|Time to Pretend
+int|Empire of the Sun|Walking on a Dream
+int|Gorillaz|Clint Eastwood
+int|Gorillaz|DARE
+int|Gorillaz|On Melancholy Hill
+int|Gorillaz|Dirty Harry
+int|Coldplay|Yellow
+int|Coldplay|The Scientist
+int|Coldplay|Clocks
+int|Coldplay|Fix You
+int|Coldplay|Paradise
+int|Coldplay|A Sky Full of Stars
+int|Coldplay|Hymn for the Weekend
+int|Coldplay|Adventure of a Lifetime
+int|Coldplay|Speed of Sound
+int|Coldplay|Trouble
+int|Coldplay|In My Place
+int|The Chainsmokers|Something Just Like This
+int|Keane|Somewhere Only We Know
+int|Keane|Everybody's Changing
+int|Snow Patrol|Chasing Cars
+int|Snow Patrol|Run
+int|The Fray|How to Save a Life
+int|Train|Hey, Soul Sister
+int|Train|Drops of Jupiter (Tell Me)
+int|Maroon 5|This Love
+int|Maroon 5|She Will Be Loved
+int|Maroon 5|Moves like Jagger
+int|Maroon 5|Sugar
+int|Maroon 5|Payphone
+int|Maroon 5|Memories
+int|Maroon 5|Girls Like You
+int|Maroon 5|Animals
+int|Maroon 5|Maps
+int|OneRepublic|Counting Stars
+int|OneRepublic|Apologize
+int|OneRepublic|Secrets
+int|OneRepublic|I Ain't Worried
+int|Imagine Dragons|Radioactive
+int|Imagine Dragons|Demons
+int|Imagine Dragons|Thunder
+int|Imagine Dragons|Bones
+int|Imagine Dragons|Enemy
+int|Imagine Dragons|Natural
+int|Imagine Dragons|It's Time
+int|Imagine Dragons|On Top of the World
+int|twenty one pilots|Stressed Out
+int|twenty one pilots|Heathens
+int|twenty one pilots|Ride
+int|Panic! At The Disco|High Hopes
+int|Panic! At The Disco|I Write Sins Not Tragedies
+int|Fall Out Boy|Centuries
+int|Fall Out Boy|Sugar, We're Goin Down
+int|Fall Out Boy|My Songs Know What You Did in the Dark (Light Em Up)
+int|Paramore|Misery Business
+int|Paramore|Still into You
+int|My Chemical Romance|Welcome to the Black Parade
+int|My Chemical Romance|Helena
+int|Avril Lavigne|Complicated
+int|Avril Lavigne|Sk8er Boi
+int|Avril Lavigne|I'm with You
+int|P!nk|Just Give Me a Reason
+int|P!nk|So What
+int|P!nk|Try
+int|P!nk|Get the Party Started
+int|P!nk|Raise Your Glass
+int|P!nk|What About Us
+int|Kelly Clarkson|Since U Been Gone
+int|Kelly Clarkson|Stronger (What Doesn't Kill You)
+int|Kelly Clarkson|Because of You
+int|Kelly Clarkson|Breakaway
+int|Christina Aguilera|Genie in a Bottle
+int|Christina Aguilera|Beautiful
+int|Christina Aguilera|Dirrty
+int|Christina Aguilera|Fighter
+int|Christina Aguilera|Candyman
+int|Britney Spears|Toxic
+int|Britney Spears|Oops!...I Did It Again
+int|Britney Spears|Womanizer
+int|Britney Spears|Circus
+int|Britney Spears|Gimme More
+int|Britney Spears|Sometimes
+int|Britney Spears|Everytime
+int|Britney Spears|I'm a Slave 4 U
+int|Backstreet Boys|I Want It That Way
+int|Backstreet Boys|Everybody (Backstreet's Back)
+int|Backstreet Boys|As Long as You Love Me
+int|Backstreet Boys|Quit Playing Games (With My Heart)
+int|Backstreet Boys|Show Me the Meaning of Being Lonely
+int|Backstreet Boys|Larger Than Life
+int|*NSYNC|Bye Bye Bye
+int|*NSYNC|It's Gonna Be Me
+int|Spice Girls|Wannabe
+int|Spice Girls|Say You'll Be There
+int|Spice Girls|Spice Up Your Life
+int|Spice Girls|2 Become 1
+int|Destiny's Child|Say My Name
+int|Destiny's Child|Survivor
+int|Destiny's Child|Bootylicious
+int|Destiny's Child|Lose My Breath
+int|TLC|No Scrubs
+int|TLC|Waterfalls
+int|Westlife|Flying Without Wings
+int|Take That|Back for Good
+int|Take That|Patience
+int|Take That|Shine
+int|Robbie Williams|Angels
+int|Robbie Williams|Feel
+int|Robbie Williams|Rock DJ
+int|Robbie Williams|Let Me Entertain You
+int|Robbie Williams|She's the One
+int|Robbie Williams|Supreme
+int|Aqua|Barbie Girl
+int|Aqua|Doctor Jones
+int|Vengaboys|Boom, Boom, Boom, Boom!!
+int|Vengaboys|We Like to Party! (The Vengabus)
+int|Eiffel 65|Blue (Da Ba Dee)
+int|Haddaway|What Is Love
+int|Dr. Alban|It's My Life
+int|2 Unlimited|No Limit
+int|2 Unlimited|Get Ready for This
+int|Corona|The Rhythm of the Night
+int|Snap!|Rhythm Is a Dancer
+int|Snap!|The Power
+int|Ace of Base|All That She Wants
+int|Ace of Base|The Sign
+int|Ace of Base|Happy Nation
+int|Culture Beat|Mr. Vain
+int|La Bouche|Be My Lover
+int|Gala|Freed from Desire
+int|Alice Deejay|Better Off Alone
+int|ATB|9 PM (Till I Come)
+int|Darude|Sandstorm
+int|Scooter|How Much Is the Fish?
+int|Fatboy Slim|Praise You
+int|Fatboy Slim|The Rockafeller Skank
+int|Fatboy Slim|Right Here, Right Now
+int|The Prodigy|Firestarter
+int|The Prodigy|Breathe
+int|The Chemical Brothers|Hey Boy Hey Girl
+int|The Chemical Brothers|Galvanize
+int|Moby|Porcelain
+int|Moby|Natural Blues
+int|Moby|Why Does My Heart Feel So Bad?
+int|Massive Attack|Teardrop
+int|Massive Attack|Unfinished Sympathy
+int|Portishead|Glory Box
+int|Faithless|Insomnia
+int|Faithless|God Is a DJ
+int|Robert Miles|Children
+int|Gigi D'Agostino|L'amour toujours
+int|Gigi D'Agostino|Bla Bla Bla
+int|Mr. Oizo|Flat Beat
+int|Benny Benassi|Satisfaction
+int|Eric Prydz|Call on Me
+int|Bob Sinclar|Love Generation
+int|Bob Sinclar|World, Hold On (Children of the Sky)
+int|Bob Sinclar|Rock This Party (Everybody Dance Now)
+int|Martin Solveig|Hello
+int|Martin Solveig|Intoxicated
+int|David Guetta|Memories
+int|David Guetta|Love Is Gone
+int|David Guetta|When Love Takes Over
+int|David Guetta|Without You
+int|David Guetta|Play Hard
+int|David Guetta|Hey Mama
+int|David Guetta|I'm Good (Blue)
+int|David Guetta|Lovers on the Sun
+int|David Guetta|She Wolf (Falling to Pieces)
+int|Calvin Harris|Summer
+int|Calvin Harris|Feel So Close
+int|Calvin Harris|This Is What You Came For
+int|Calvin Harris|One Kiss
+int|Calvin Harris|How Deep Is Your Love
+int|Calvin Harris|Blame
+int|Calvin Harris|Outside
+int|Calvin Harris|Feels
+int|Calvin Harris|Giant
+int|Avicii|Levels
+int|Avicii|Hey Brother
+int|Avicii|The Nights
+int|Avicii|Waiting for Love
+int|Avicii|Without You
+int|Avicii|Addicted to You
+int|Swedish House Mafia|Don't You Worry Child
+int|Swedish House Mafia|Save the World
+int|Kygo|Firestone
+int|Kygo|Stole the Show
+int|Kygo|It Ain't Me
+int|Martin Garrix|Animals
+int|Martin Garrix|Scared to Be Lonely
+int|Martin Garrix|In the Name of Love
+int|The Chainsmokers|Closer
+int|The Chainsmokers|Don't Let Me Down
+int|The Chainsmokers|Paris
+int|The Chainsmokers|Roses
+int|Major Lazer|Lean On
+int|Major Lazer|Cold Water
+int|DJ Snake|Taki Taki
+int|DJ Snake|Let Me Love You
+int|DJ Snake|Turn Down for What
+int|DJ Snake|Middle
+int|Kungs|This Girl
+int|Kungs|Never Going Home
+int|Ofenbach|Be Mine
+int|Ofenbach|Katchi
+int|Robin Schulz|Prayer in C
+int|Robin Schulz|Sugar
+int|Lost Frequencies|Are You with Me
+int|Lost Frequencies|Reality
+int|Felix Jaehn|Ain't Nobody (Loves Me Better)
+int|Alan Walker|Faded
+int|Alan Walker|Alone
+int|Marshmello|Happier
+int|Clean Bandit|Rather Be
+int|Clean Bandit|Rockabye
+int|Clean Bandit|Symphony
+int|Disclosure|Latch
+int|Duke Dumont|Ocean Drive
+int|Amy Winehouse|Rehab
+int|Amy Winehouse|Back to Black
+int|Amy Winehouse|Valerie
+int|Amy Winehouse|You Know I'm No Good
+int|Amy Winehouse|Tears Dry on Their Own
+int|Adele|Hello
+int|Adele|Someone Like You
+int|Adele|Set Fire to the Rain
+int|Adele|Skyfall
+int|Adele|Easy on Me
+int|Adele|Rumour Has It
+int|Adele|Make You Feel My Love
+int|Adele|Chasing Pavements
+int|Adele|When We Were Young
+int|Duffy|Mercy
+int|Lily Allen|Smile
+int|Lily Allen|Not Fair
+int|Florence + the Machine|Dog Days Are Over
+int|Florence + the Machine|You've Got the Love
+int|Florence + the Machine|Shake It Out
+int|Lana Del Rey|Video Games
+int|Lana Del Rey|Summertime Sadness
+int|Lana Del Rey|Born to Die
+int|Lana Del Rey|Young and Beautiful
+int|Lana Del Rey|West Coast
+int|Lorde|Royals
+int|Lorde|Team
+int|Lorde|Green Light
+int|Sia|Cheap Thrills
+int|Sia|Elastic Heart
+int|Sia|Unstoppable
+int|Sia|The Greatest
+int|Rihanna|Diamonds
+int|Rihanna|Only Girl (In the World)
+int|Rihanna|We Found Love
+int|Rihanna|Don't Stop the Music
+int|Rihanna|Work
+int|Rihanna|Rude Boy
+int|Rihanna|S&M
+int|Rihanna|Pon de Replay
+int|Rihanna|Where Have You Been
+int|Rihanna|Disturbia
+int|Rihanna|What's My Name?
+int|Rihanna|Stay
+int|Rihanna|Needed Me
+int|Rihanna|SOS
+int|Beyoncé|Single Ladies (Put a Ring on It)
+int|Beyoncé|Halo
+int|Beyoncé|Irreplaceable
+int|Beyoncé|Run the World (Girls)
+int|Beyoncé|Love On Top
+int|Beyoncé|Drunk in Love
+int|Beyoncé|Formation
+int|Beyoncé|CUFF IT
+int|Beyoncé|Baby Boy
+int|Beyoncé|Sweet Dreams
+int|Lady Gaga|Poker Face
+int|Lady Gaga|Just Dance
+int|Lady Gaga|Alejandro
+int|Lady Gaga|Telephone
+int|Lady Gaga|Born This Way
+int|Lady Gaga|Paparazzi
+int|Lady Gaga|Shallow
+int|Lady Gaga|Applause
+int|Lady Gaga|Rain on Me
+int|Lady Gaga|Hold My Hand
+int|Lady Gaga|Bloody Mary
+int|Lady Gaga|Die With a Smile
+int|Lady Gaga|Abracadabra
+int|Katy Perry|Roar
+int|Katy Perry|Dark Horse
+int|Katy Perry|Hot n Cold
+int|Katy Perry|I Kissed a Girl
+int|Katy Perry|California Gurls
+int|Katy Perry|Teenage Dream
+int|Katy Perry|Last Friday Night (T.G.I.F.)
+int|Katy Perry|E.T.
+int|Katy Perry|Wide Awake
+int|Katy Perry|Part of Me
+int|Taylor Swift|Love Story
+int|Taylor Swift|You Belong with Me
+int|Taylor Swift|Blank Space
+int|Taylor Swift|Bad Blood
+int|Taylor Swift|Anti-Hero
+int|Taylor Swift|Cruel Summer
+int|Taylor Swift|Style
+int|Taylor Swift|We Are Never Ever Getting Back Together
+int|Taylor Swift|I Knew You Were Trouble.
+int|Taylor Swift|Look What You Made Me Do
+int|Taylor Swift|cardigan
+int|Taylor Swift|Delicate
+int|Taylor Swift|The Fate of Ophelia
+int|Ed Sheeran|Perfect
+int|Ed Sheeran|Thinking Out Loud
+int|Ed Sheeran|Photograph
+int|Ed Sheeran|Bad Habits
+int|Ed Sheeran|Shivers
+int|Ed Sheeran|The A Team
+int|Ed Sheeran|Castle on the Hill
+int|Ed Sheeran|Galway Girl
+int|Ed Sheeran|Sing
+int|Ed Sheeran|I Don't Care
+int|Ed Sheeran|Lego House
+int|Ed Sheeran|Don't
+int|Bruno Mars|Grenade
+int|Bruno Mars|Locked Out of Heaven
+int|Bruno Mars|When I Was Your Man
+int|Bruno Mars|24K Magic
+int|Bruno Mars|That's What I Like
+int|Bruno Mars|Talking to the Moon
+int|Bruno Mars|Count on Me
+int|Bruno Mars|The Lazy Song
+int|Silk Sonic|Leave the Door Open
+int|ROSÉ|APT.
+int|Justin Bieber|Baby
+int|Justin Bieber|Sorry
+int|Justin Bieber|Love Yourself
+int|Justin Bieber|What Do You Mean?
+int|Justin Bieber|Peaches
+int|Justin Bieber|STAY
+int|Justin Bieber|Ghost
+int|Justin Bieber|Yummy
+int|Justin Bieber|Boyfriend
+int|Justin Timberlake|Cry Me a River
+int|Justin Timberlake|SexyBack
+int|Justin Timberlake|Mirrors
+int|Justin Timberlake|CAN'T STOP THE FEELING!
+int|Justin Timberlake|Rock Your Body
+int|Justin Timberlake|What Goes Around...Comes Around
+int|Usher|Yeah!
+int|Usher|DJ Got Us Fallin' in Love
+int|Usher|OMG
+int|Usher|Burn
+int|Chris Brown|With You
+int|Chris Brown|Forever
+int|Chris Brown|Don't Wake Me Up
+int|Chris Brown|Under the Influence
+int|Ne-Yo|So Sick
+int|Ne-Yo|Miss Independent
+int|Ne-Yo|Because of You
+int|Akon|Lonely
+int|Akon|Smack That
+int|Akon|Don't Matter
+int|Akon|Right Now (Na Na Na)
+int|Sean Paul|Temperature
+int|Sean Paul|Get Busy
+int|Sean Paul|Gimme the Light
+int|Shaggy|It Wasn't Me
+int|Shaggy|Boombastic
+int|Bob Marley & The Wailers|No Woman, No Cry
+int|Bob Marley & The Wailers|Three Little Birds
+int|Bob Marley & The Wailers|One Love / People Get Ready
+int|Bob Marley & The Wailers|Is This Love
+int|Bob Marley & The Wailers|Buffalo Soldier
+int|Bob Marley & The Wailers|Jamming
+int|Bob Marley & The Wailers|Get Up, Stand Up
+int|Bob Marley & The Wailers|Redemption Song
+int|UB40|Red Red Wine
+int|UB40|Kingston Town
+int|UB40|(I Can't Help) Falling in Love with You
+int|Inner Circle|Bad Boys
+int|OMI|Cheerleader
+int|Eminem|Without Me
+int|Eminem|The Real Slim Shady
+int|Eminem|Stan
+int|Eminem|Mockingbird
+int|Eminem|Not Afraid
+int|Eminem|Love the Way You Lie
+int|Eminem|'Till I Collapse
+int|Eminem|My Name Is
+int|Eminem|Rap God
+int|Eminem|When I'm Gone
+int|Eminem|Sing for the Moment
+int|Dr. Dre|Still D.R.E.
+int|Dr. Dre|Forgot About Dre
+int|Dr. Dre|The Next Episode
+int|Snoop Dogg|Drop It Like It's Hot
+int|Snoop Dogg|Gin and Juice
+int|2Pac|California Love
+int|2Pac|Changes
+int|2Pac|Dear Mama
+int|The Notorious B.I.G.|Juicy
+int|The Notorious B.I.G.|Hypnotize
+int|The Notorious B.I.G.|Mo Money Mo Problems
+int|Coolio|Gangsta's Paradise
+int|Will Smith|Men in Black
+int|Will Smith|Gettin' Jiggy wit It
+int|Will Smith|Miami
+int|Fugees|Killing Me Softly with His Song
+int|Fugees|Ready or Not
+int|Ms. Lauryn Hill|Doo Wop (That Thing)
+int|Outkast|Ms. Jackson
+int|Outkast|Roses
+int|Nelly|Hot in Herre
+int|Nelly|Dilemma
+int|50 Cent|In da Club
+int|50 Cent|Candy Shop
+int|50 Cent|P.I.M.P.
+int|50 Cent|21 Questions
+int|Missy Elliott|Get Ur Freak On
+int|Missy Elliott|Work It
+int|Missy Elliott|Lose Control
+int|Kanye West|Stronger
+int|Kanye West|Gold Digger
+int|Kanye West|Heartless
+int|Kanye West|All of the Lights
+int|Kanye West|Power
+int|Kanye West|Flashing Lights
+int|Kanye West|Good Life
+int|JAY-Z|Empire State of Mind
+int|JAY-Z|99 Problems
+int|Black Eyed Peas|Where Is the Love?
+int|Black Eyed Peas|Boom Boom Pow
+int|Black Eyed Peas|Shut Up
+int|Black Eyed Peas|Let's Get It Started
+int|Black Eyed Peas|My Humps
+int|Black Eyed Peas|Don't Phunk with My Heart
+int|Black Eyed Peas|Meet Me Halfway
+int|Black Eyed Peas|The Time (Dirty Bit)
+int|Fergie|Fergalicious
+int|Fergie|Big Girls Don't Cry
+int|Fergie|Glamorous
+int|Fergie|London Bridge
+int|Gwen Stefani|Hollaback Girl
+int|Gwen Stefani|Rich Girl
+int|Gwen Stefani|The Sweet Escape
+int|Nelly Furtado|Maneater
+int|Nelly Furtado|Promiscuous
+int|Nelly Furtado|I'm Like a Bird
+int|Nelly Furtado|Say It Right
+int|Nelly Furtado|All Good Things (Come to an End)
+int|Timbaland|Apologize
+int|Timbaland|The Way I Are
+int|Pitbull|Give Me Everything
+int|Pitbull|Timber
+int|Pitbull|Hotel Room Service
+int|Pitbull|I Know You Want Me (Calle Ocho)
+int|Pitbull|Rain Over Me
+int|Pitbull|Feel This Moment
+int|Flo Rida|Low
+int|Flo Rida|Whistle
+int|Flo Rida|Club Can't Handle Me
+int|Flo Rida|Good Feeling
+int|Flo Rida|Wild Ones
+int|Flo Rida|My House
+int|Flo Rida|Right Round
+int|LMFAO|Party Rock Anthem
+int|LMFAO|Sexy and I Know It
+int|Kesha|TiK ToK
+int|Kesha|Die Young
+int|Kesha|Blow
+int|Jason Derulo|Talk Dirty
+int|Jason Derulo|Want to Want Me
+int|Jason Derulo|Whatcha Say
+int|Jason Derulo|Ridin' Solo
+int|Jason Derulo|Swalla
+int|Jason Derulo|Savage Love (Laxed - Siren Beat)
+int|Taio Cruz|Dynamite
+int|Taio Cruz|Break Your Heart
+int|Owl City|Fireflies
+int|MIKA|Grace Kelly
+int|MIKA|Relax, Take It Easy
+int|MIKA|Love Today
+int|MIKA|Popular Song
+int|MIKA|Happy Ending
+int|James Blunt|You're Beautiful
+int|James Blunt|1973
+int|James Blunt|Goodbye My Lover
+int|James Blunt|Bonfire Heart
+int|Jason Mraz|I'm Yours
+int|Jason Mraz|I Won't Give Up
+int|Jack Johnson|Better Together
+int|Jack Johnson|Upside Down
+int|Jack Johnson|Banana Pancakes
+int|John Legend|All of Me
+int|John Legend|Ordinary People
+int|Alicia Keys|Fallin'
+int|Alicia Keys|No One
+int|Alicia Keys|If I Ain't Got You
+int|Alicia Keys|Girl on Fire
+int|Alicia Keys|Empire State of Mind (Part II) Broken Down
+int|Norah Jones|Don't Know Why
+int|Michael Bublé|Everything
+int|Michael Bublé|Haven't Met You Yet
+int|Michael Bublé|It's Beginning to Look a Lot Like Christmas
+int|Jamiroquai|Virtual Insanity
+int|Jamiroquai|Cosmic Girl
+int|Jamiroquai|Canned Heat
+int|Seal|Kiss from a Rose
+int|Seal|Crazy
+int|Lenny Kravitz|Fly Away
+int|Lenny Kravitz|Are You Gonna Go My Way
+int|Lenny Kravitz|American Woman
+int|Lenny Kravitz|It Ain't Over 'Til It's Over
+int|Lenny Kravitz|Again
+int|Sheryl Crow|All I Wanna Do
+int|Sheryl Crow|Soak Up the Sun
+int|Natalie Imbruglia|Torn
+int|Dido|Thank You
+int|Dido|White Flag
+int|Dido|Here with Me
+int|Texas|Say What You Want
+int|Texas|Black Eyed Boy
+int|Texas|Summer Son
+int|Texas|In Our Lifetime
+int|Suzanne Vega|Tom's Diner
+int|Tracy Chapman|Fast Car
+int|Tracy Chapman|Talkin' 'bout a Revolution
+int|Sinéad O'Connor|Nothing Compares 2 U
+int|Des'ree|You Gotta Be
+int|Des'ree|Life
+int|Toni Braxton|Un-Break My Heart
+int|Brandy|The Boy Is Mine
+int|Boyz II Men|End of the Road
+int|Mary J. Blige|Family Affair
+int|Aaliyah|Try Again
+int|Pharrell Williams|Freedom
+int|Robin Thicke|Blurred Lines
+int|Daft Punk|Around the World
+int|Daft Punk|Harder, Better, Faster, Stronger
+int|Daft Punk|Instant Crush
+int|Daft Punk|Digital Love
+int|Daft Punk|Something About Us
+int|Daft Punk|Lose Yourself to Dance
+int|The Weeknd|Starboy
+int|The Weeknd|Save Your Tears
+int|The Weeknd|Can't Feel My Face
+int|The Weeknd|The Hills
+int|The Weeknd|Die For You
+int|The Weeknd|I Feel It Coming
+int|The Weeknd|In Your Eyes
+int|The Weeknd|Earned It
+int|The Weeknd|Call Out My Name
+int|Drake|Hotline Bling
+int|Drake|One Dance
+int|Drake|God's Plan
+int|Drake|In My Feelings
+int|Drake|Passionfruit
+int|Drake|Started From the Bottom
+int|Drake|Hold On, We're Going Home
+int|Drake|Nice For What
+int|Post Malone|Sunflower (Spider-Man: Into the Spider-Verse)
+int|Post Malone|rockstar
+int|Post Malone|Congratulations
+int|Post Malone|Better Now
+int|Post Malone|I Fall Apart
+int|Post Malone|White Iverson
+int|Post Malone|Psycho
+int|Post Malone|Wow.
+int|Post Malone|I Had Some Help
+int|Travis Scott|SICKO MODE
+int|Travis Scott|goosebumps
+int|Travis Scott|HIGHEST IN THE ROOM
+int|Travis Scott|FE!N
+int|Kendrick Lamar|HUMBLE.
+int|Kendrick Lamar|Not Like Us
+int|Kendrick Lamar|Swimming Pools (Drank)
+int|Kendrick Lamar|Alright
+int|Kendrick Lamar|Money Trees
+int|Kendrick Lamar|All The Stars
+int|Kendrick Lamar|King Kunta
+int|Kendrick Lamar|luther
+int|SZA|Kill Bill
+int|SZA|Good Days
+int|SZA|Snooze
+int|SZA|Saturn
+int|Doja Cat|Say So
+int|Doja Cat|Kiss Me More
+int|Doja Cat|Woman
+int|Doja Cat|Paint The Town Red
+int|Doja Cat|Streets
+int|Cardi B|Bodak Yellow
+int|Cardi B|I Like It
+int|Cardi B|WAP
+int|Nicki Minaj|Super Bass
+int|Nicki Minaj|Starships
+int|Nicki Minaj|Anaconda
+int|Nicki Minaj|Pound the Alarm
+int|Megan Thee Stallion|Savage
+int|Lil Nas X|Old Town Road
+int|Lil Nas X|MONTERO (Call Me By Your Name)
+int|Lil Nas X|INDUSTRY BABY
+int|Lil Nas X|Panini
+int|Lizzo|Truth Hurts
+int|Lizzo|Good as Hell
+int|Lizzo|About Damn Time
+int|Lizzo|Juice
+int|Billie Eilish|ocean eyes
+int|Billie Eilish|when the party's over
+int|Billie Eilish|everything i wanted
+int|Billie Eilish|lovely
+int|Billie Eilish|Happier Than Ever
+int|Billie Eilish|What Was I Made For?
+int|Billie Eilish|BIRDS OF A FEATHER
+int|Billie Eilish|LUNCH
+int|Billie Eilish|bury a friend
+int|Billie Eilish|No Time To Die
+int|Billie Eilish|Therefore I Am
+int|Billie Eilish|WILDFLOWER
+int|Olivia Rodrigo|good 4 u
+int|Olivia Rodrigo|deja vu
+int|Olivia Rodrigo|vampire
+int|Olivia Rodrigo|traitor
+int|Olivia Rodrigo|get him back!
+int|Dua Lipa|New Rules
+int|Dua Lipa|Don't Start Now
+int|Dua Lipa|Physical
+int|Dua Lipa|IDGAF
+int|Dua Lipa|Break My Heart
+int|Dua Lipa|Be the One
+int|Dua Lipa|Houdini
+int|Dua Lipa|Dance The Night
+int|Dua Lipa|Training Season
+int|Harry Styles|Watermelon Sugar
+int|Harry Styles|Sign of the Times
+int|Harry Styles|Adore You
+int|Harry Styles|Late Night Talking
+int|Harry Styles|Falling
+int|Harry Styles|Golden
+int|One Direction|What Makes You Beautiful
+int|One Direction|Story of My Life
+int|One Direction|Drag Me Down
+int|One Direction|Night Changes
+int|One Direction|Best Song Ever
+int|One Direction|Little Things
+int|One Direction|Steal My Girl
+int|One Direction|Live While We're Young
+int|Little Mix|Shout Out to My Ex
+int|Little Mix|Black Magic
+int|Little Mix|Wings
+int|Ariana Grande|thank u, next
+int|Ariana Grande|7 rings
+int|Ariana Grande|positions
+int|Ariana Grande|no tears left to cry
+int|Ariana Grande|Problem
+int|Ariana Grande|Break Free
+int|Ariana Grande|Side to Side
+int|Ariana Grande|Into You
+int|Ariana Grande|Dangerous Woman
+int|Ariana Grande|God is a woman
+int|Ariana Grande|we can't be friends (wait for your love)
+int|Ariana Grande|yes, and?
+int|Jessie J|Price Tag
+int|Jessie J|Domino
+int|Jessie J|Bang Bang
+int|Selena Gomez|Lose You To Love Me
+int|Selena Gomez|Come & Get It
+int|Selena Gomez|Hands to Myself
+int|Selena Gomez|Wolves
+int|Selena Gomez|Same Old Love
+int|Rema|Calm Down
+int|Demi Lovato|Heart Attack
+int|Demi Lovato|Sorry Not Sorry
+int|Demi Lovato|Cool for the Summer
+int|Idina Menzel|Let It Go
+int|Miley Cyrus|Wrecking Ball
+int|Miley Cyrus|Party in the U.S.A.
+int|Miley Cyrus|We Can't Stop
+int|Miley Cyrus|The Climb
+int|Miley Cyrus|Malibu
+int|Miley Cyrus|Midnight Sky
+int|Shawn Mendes|Stitches
+int|Shawn Mendes|Treat You Better
+int|Shawn Mendes|There's Nothing Holdin' Me Back
+int|Shawn Mendes|In My Blood
+int|Shawn Mendes|Mercy
+int|Shawn Mendes|Señorita
+int|Charlie Puth|Attention
+int|Charlie Puth|We Don't Talk Anymore
+int|Charlie Puth|Light Switch
+int|Charlie Puth|One Call Away
+int|Wiz Khalifa|See You Again
+int|Wiz Khalifa|Black and Yellow
+int|Sam Smith|Stay With Me
+int|Sam Smith|Too Good At Goodbyes
+int|Sam Smith|I'm Not The Only One
+int|Sam Smith|Unholy
+int|Sam Smith|Dancing With A Stranger
+int|Sam Smith|Writing's On The Wall
+int|Lewis Capaldi|Before You Go
+int|Lewis Capaldi|Bruises
+int|Lewis Capaldi|Forget Me
+int|George Ezra|Budapest
+int|George Ezra|Shotgun
+int|George Ezra|Paradise
+int|George Ezra|Green Green Grass
+int|Tom Odell|Another Love
+int|Hozier|Take Me to Church
+int|Hozier|Too Sweet
+int|Hozier|Work Song
+int|Vance Joy|Riptide
+int|Passenger|Let Her Go
+int|Rag'n'Bone Man|Human
+int|James Arthur|Say You Won't Let Go
+int|James Arthur|Impossible
+int|Sam Fender|Seventeen Going Under
+int|Glass Animals|Heat Waves
+int|The Neighbourhood|Sweater Weather
+int|Tame Impala|The Less I Know the Better
+int|Tame Impala|Let It Happen
+int|Foster the People|Pumped Up Kicks
+int|fun.|We Are Young
+int|fun.|Some Nights
+int|Of Monsters and Men|Little Talks
+int|Portugal. The Man|Feel It Still
+int|WALK THE MOON|Shut Up and Dance
+int|American Authors|Best Day of My Life
+int|Capital Cities|Safe and Sound
+int|The Lumineers|Ho Hey
+int|The Lumineers|Ophelia
+int|Mumford & Sons|Little Lion Man
+int|Mumford & Sons|I Will Wait
+int|Bastille|Pompeii
+int|Years & Years|King
+int|Two Door Cinema Club|What You Know
+int|Phoenix|Lisztomania
+int|Phoenix|1901
+int|M83|Midnight City
+int|Justice|D.A.N.C.E.
+int|Kavinsky|Nightcall
+int|Air|Sexy Boy
+int|Modjo|Lady (Hear Me Tonight)
+int|Stardust|Music Sounds Better With You
+int|Petit Biscuit|Sunset Lover
+int|Imany|Don't Be So Shy
+int|Jain|Come
+int|Asaf Avidan|One Day / Reckoning Song
+int|Mr. Probz|Waves
+int|Milky Chance|Stolen Dance
+int|Klingande|Jubel
+int|Kate Bush|Wuthering Heights
+int|Kate Bush|Babooshka
+int|Journey|Separate Ways (Worlds Apart)
+int|Journey|Any Way You Want It
+int|Survivor|Burning Heart
+int|Rick Springfield|Jessie's Girl
+int|Joan Jett & the Blackhearts|I Love Rock 'n' Roll
+int|Pat Benatar|Hit Me With Your Best Shot
+int|Heart|Alone
+int|Bobby McFerrin|Don't Worry, Be Happy
+int|Harry Belafonte|Day-O (The Banana Boat Song)
+int|Dolly Parton|Jolene
+int|Dolly Parton|9 to 5
+int|Johnny Cash|Hurt
+int|Johnny Cash|Ring of Fire
+int|Johnny Cash|Folsom Prison Blues
+int|John Denver|Take Me Home, Country Roads
+int|Kenny Rogers|The Gambler
+int|Shania Twain|Man! I Feel Like a Woman!
+int|Shania Twain|You're Still the One
+int|Shania Twain|That Don't Impress Me Much
+int|Leonard Cohen|Hallelujah
+int|Leonard Cohen|Suzanne
+int|Jeff Buckley|Hallelujah
+int|Cat Stevens|Wild World
+int|Cat Stevens|Father and Son
+int|Don McLean|American Pie
+int|Don McLean|Vincent
+int|Neil Young|Heart of Gold
+int|Neil Young|Rockin' in the Free World
+int|Eric Clapton|Layla
+int|Eric Clapton|Tears in Heaven
+int|Eric Clapton|Wonderful Tonight
+int|Eric Clapton|Cocaine
+int|Santana|Smooth
+int|Santana|Maria Maria
+int|Santana|Black Magic Woman
+int|Bill Withers|Ain't No Sunshine
+int|Bill Withers|Lean on Me
+int|Grover Washington, Jr.|Just the Two of Us
+int|Barry White|You're the First, the Last, My Everything
+int|Barry White|Can't Get Enough of Your Love, Babe
+int|Commodores|Easy
+int|The Jacksons|Can You Feel It
+int|The Jacksons|Blame It on the Boogie
+int|Michael Sembello|Maniac
+int|Huey Lewis & The News|The Power of Love
+int|Ray Parker Jr.|Ghostbusters
+int|Joe Cocker|You Can Leave Your Hat On
+int|Joe Cocker|Unchain My Heart
+int|The Bangles|Walk Like an Egyptian
+int|The Bangles|Eternal Flame
+int|The Bangles|Manic Monday
+int|Belinda Carlisle|Heaven Is a Place on Earth
+int|Tiffany|I Think We're Alone Now
+int|Kylie Minogue|Can't Get You Out of My Head
+int|Kylie Minogue|Spinning Around
+int|Kylie Minogue|The Loco-Motion
+int|Kylie Minogue|I Should Be So Lucky
+int|Kylie Minogue|Padam Padam
+int|Kylie Minogue|Love at First Sight
+int|Sophie Ellis-Bextor|Murder on the Dancefloor
+int|Moloko|Sing It Back
+int|Daniel Powter|Bad Day
+int|Gnarls Barkley|Crazy
+int|Corinne Bailey Rae|Put Your Records On
+int|KT Tunstall|Black Horse and the Cherry Tree
+int|KT Tunstall|Suddenly I See
+int|Natasha Bedingfield|Unwritten
+int|Christina Perri|A Thousand Years
+int|Zara Larsson|Lush Life
+int|Zara Larsson|Never Forget You
+int|Tove Lo|Habits (Stay High)
+int|Ava Max|Sweet but Psycho
+int|Ava Max|Kings & Queens
+int|Bebe Rexha|Meant to Be
+int|Halsey|Without Me
+int|Jack Harlow|First Class
+int|Benson Boone|Beautiful Things
+int|Teddy Swims|Lose Control
+int|Chappell Roan|Good Luck, Babe!
+int|Chappell Roan|Pink Pony Club
+int|Chappell Roan|HOT TO GO!
+int|Sabrina Carpenter|Please Please Please
+int|Sabrina Carpenter|Taste
+int|Sabrina Carpenter|Feather
+int|Sabrina Carpenter|Nonsense
+int|Sabrina Carpenter|Manchild
+int|Gracie Abrams|That's So True
+int|Tate McRae|greedy
+int|Noah Kahan|Stick Season
+int|Zach Bryan|Something in the Orange
+int|Myles Smith|Stargazing
+int|Alex Warren|Ordinary
+int|Kenya Grace|Strangers
+int|Tyla|Water
+int|RAYE|Escapism.
+int|Jung Kook|Seven
+int|BTS|Dynamite
+int|BTS|Butter
+int|PSY|Gangnam Style
+int|Måneskin|Beggin'
+int|Måneskin|I WANNA BE YOUR SLAVE
+int|Måneskin|ZITTI E BUONI
+int|Loreen|Euphoria
+int|Loreen|Tattoo
+int|Lykke Li|I Follow Rivers
+int|Mark Ronson|Nothing Breaks Like a Heart
+fr|Stromae|Mon amour
+fr|Stromae|Ma meilleure ennemie
+fr|Gims|Ciel
+fr|Gims|Sois pas timide
+fr|Gims|Spider
+fr|Gims|Après vous madame
+fr|Dadju|Compliqué
+fr|Slimane|Des milliers de je t'aime
+fr|Soprano|Près des étoiles
+fr|Soprano|Chasseur d'étoiles
+fr|Soprano|Le coach
+fr|Soprano|Dingue
+fr|Bigflo & Oli|Papa
+fr|Bigflo & Oli|Coup de vieux
+fr|Orelsan|La pluie
+fr|Naps|Best life
+fr|Naps|Les mêmes
+fr|Clara Luciani|Tout pour moi
+fr|Pierre Garnier|Nous on sait
+fr|Pierre Garnier|Chaque seconde
+fr|Lomepal|1000°C
+fr|Gazo|Notre Dame
+fr|Gazo|Rappel
+fr|Werenoi|Laboratoire
+fr|Werenoi|Pyramide
+fr|Theodora|Kongolese sous BBL
+fr|Yamê|Bécane
+fr|Jungeli|Petit génie
+fr|Vegedream|Ramenez la coupe à la maison
+fr|Lartiste|Chocolat
+fr|Lartiste|Mafiosa
+fr|Colonel Reyel|Celui
+fr|Colonel Reyel|Toutes les nuits
+fr|La Fouine|Ma meilleure
+fr|Helmut Fritz|Ça m'énerve
+fr|Camélia Jordana|Non, non, non (Écouter Barbara)
+fr|L.E.J|Summer 2015
+fr|La Zarra|Évidemment
+fr|Collectif Métissé|Laisse tomber tes problèmes
+fr|Hervé|Si bien du mal
+fr|Black M|Mme Pavoshko
+fr|Keen'V|Dis-moi oui (Marina)
+fr|Keen'V|Saint-Tropez
+fr|Wejdene|Coco
+fr|Soolking|Dalida
+fr|Maes|Madrina
+fr|Djadja & Dinaz|On s'promet
+fr|Ninho|La vie qu'on mène
+fr|Ninho|Goutte d'eau
+fr|SDM|Bolide allemand
+fr|Koba LaD|RR 9.1
+fr|Naza|Joli bébé
+fr|Eva|On fleek
+fr|Jérémy Frérot|Revoir
+fr|Christine and the Queens|Girlfriend
+fr|Jul|Bande organisée
+fr|Calogero|Je joue de la musique
+fr|MHD|Afro Trap Part. 7 (La puissance)
+fr|Gradur|Sheguey Vara
+fr|Vitaa|Peter Pan
+fr|Dystinct|Ya Lili
+fr|Amel Bent|Jusqu'au bout
+fr|Tiakola|Si j'savais
+fr|Tiakola|La clé
+fr|Gazo|La Mélo est Gangx
+fr|Hamza|Fade Up
+fr|Ninho|Tout en Gucci
+fr|SCH|Champs-Élysées
+fr|Booba|Mona Lisa
+fr|Niska|Salé
+int|Taylor Swift|Wildest Dreams
+int|Taylor Swift|Out of the Woods
+int|Taylor Swift|Lover
+int|Taylor Swift|ME!
+int|Taylor Swift|willow
+int|Taylor Swift|exile
+int|Taylor Swift|Karma
+int|Taylor Swift|Lavender Haze
+int|Taylor Swift|Is It Over Now? (Taylor's Version)
+int|Taylor Swift|Fortnight
+int|Taylor Swift|Getaway Car
+int|Taylor Swift|...Ready For It?
+int|Taylor Swift|Gorgeous
+int|Taylor Swift|The Man
+int|Taylor Swift|Enchanted
+int|Taylor Swift|22
+int|Taylor Swift|august
+int|Taylor Swift|Paper Rings
+int|Taylor Swift|You Need To Calm Down
+int|Taylor Swift|Bejeweled
+int|Taylor Swift|Midnight Rain
+int|Taylor Swift|Down Bad
+int|Taylor Swift|So High School
+int|Taylor Swift|Opalite
+int|Taylor Swift|Elizabeth Taylor
+int|Ed Sheeran|Afterglow
+int|Ed Sheeran|Eyes Closed
+int|Ed Sheeran|Azizam
+int|Ed Sheeran|Sapphire
+int|Ed Sheeran|Overpass Graffiti
+int|Ed Sheeran|2step
+int|Ed Sheeran|Beautiful People
+int|Ed Sheeran|Happier
+int|Ed Sheeran|Dive
+int|Ed Sheeran|Supermarket Flowers
+int|Ed Sheeran|Give Me Love
+int|Ed Sheeran|Kiss Me
+int|Ed Sheeran|Bloodstream
+int|Ed Sheeran|Celestial
+int|Billie Eilish|bellyache
+int|Billie Eilish|idontwannabeyouanymore
+int|Billie Eilish|you should see me in a crown
+int|Billie Eilish|all the good girls go to hell
+int|Billie Eilish|my future
+int|Billie Eilish|Your Power
+int|Billie Eilish|NDA
+int|Billie Eilish|TV
+int|Billie Eilish|CHIHIRO
+int|Billie Eilish|THE GREATEST
+int|Billie Eilish|L'AMOUR DE MA VIE
+int|Billie Eilish|Bored
+int|Billie Eilish|COPYCAT
+int|Dua Lipa|Hallucinate
+int|Dua Lipa|Love Again
+int|Dua Lipa|Electricity
+int|Dua Lipa|Kiss and Make Up
+int|Dua Lipa|Blow Your Mind (Mwah)
+int|Dua Lipa|Hotter Than Hell
+int|Dua Lipa|Illusion
+int|Dua Lipa|Fever
+int|Dua Lipa|Sweetest Pie
+int|The Weeknd|Often
+int|The Weeknd|Reminder
+int|The Weeknd|Party Monster
+int|The Weeknd|Pray For Me
+int|The Weeknd|Heartless
+int|The Weeknd|Out of Time
+int|The Weeknd|Sacrifice
+int|The Weeknd|Less Than Zero
+int|The Weeknd|Dancing In The Flames
+int|The Weeknd|São Paulo
+int|The Weeknd|Moth To A Flame
+int|The Weeknd|Popular
+int|The Weeknd|One Of The Girls
+int|The Weeknd|Take My Breath
+int|The Weeknd|Is There Someone Else?
+int|Metro Boomin|Creepin'
+int|Metro Boomin|Superhero (Heroes & Villains)
+int|Metro Boomin|Calling
+int|Drake|Rich Flex
+int|Drake|Jimmy Cooks
+int|Drake|Toosie Slide
+int|Drake|Laugh Now Cry Later
+int|Drake|Way 2 Sexy
+int|Drake|Search & Rescue
+int|Drake|Massive
+int|Drake|Headlines
+int|Drake|Controlla
+int|Drake|Too Good
+int|Drake|Fake Love
+int|Drake|Nonstop
+int|Drake|Money In The Grave
+int|Drake|Life Is Good
+int|Drake|Knife Talk
+int|Drake|First Person Shooter
+int|Post Malone|Chemical
+int|Post Malone|Mourning
+int|Post Malone|Pour Me A Drink
+int|Post Malone|Saint-Tropez
+int|Post Malone|Goodbyes
+int|Post Malone|Take What You Want
+int|Post Malone|Hollywood's Bleeding
+int|Post Malone|Motley Crew
+int|Post Malone|I Like You (A Happier Song)
+int|Post Malone|Cooped Up
+int|Post Malone|Enemies
+int|Travis Scott|Antidote
+int|Travis Scott|BUTTERFLY EFFECT
+int|Travis Scott|STARGAZING
+int|Travis Scott|MY EYES
+int|Travis Scott|Franchise
+int|Kendrick Lamar|squabble up
+int|Kendrick Lamar|tv off
+int|Kendrick Lamar|LOVE.
+int|Kendrick Lamar|DNA.
+int|Kendrick Lamar|N95
+int|Kendrick Lamar|Rich Spirit
+int|Kendrick Lamar|Like That
+int|Kendrick Lamar|euphoria
+int|Kendrick Lamar|Bitch, Don't Kill My Vibe
+int|Kendrick Lamar|i
+int|Kendrick Lamar|Die Hard
+int|SZA|The Weekend
+int|SZA|Love Galore
+int|SZA|I Hate U
+int|SZA|Shirt
+int|SZA|Nobody Gets Me
+int|SZA|30 for 30
+int|Doja Cat|Need to Know
+int|Doja Cat|Agora Hills
+int|Doja Cat|Juicy
+int|Doja Cat|Get Into It (Yuh)
+int|Doja Cat|Boss Bitch
+int|Doja Cat|Jealous Type
+int|Ariana Grande|34+35
+int|Ariana Grande|pov
+int|Ariana Grande|Stuck with U
+int|Ariana Grande|the boy is mine
+int|Ariana Grande|bloodline
+int|Ariana Grande|needy
+int|Ariana Grande|imagine
+int|Ariana Grande|breathin
+int|Ariana Grande|Santa Tell Me
+int|Ariana Grande|Love Me Harder
+int|Ariana Grande|One Last Time
+int|Ariana Grande|Focus
+int|Ariana Grande|supernatural
+int|Olivia Rodrigo|favorite crime
+int|Olivia Rodrigo|enough for you
+int|Olivia Rodrigo|happier
+int|Olivia Rodrigo|bad idea right?
+int|Olivia Rodrigo|all-american bitch
+int|Olivia Rodrigo|obsessed
+int|Olivia Rodrigo|brutal
+int|Olivia Rodrigo|jealousy, jealousy
+int|Olivia Rodrigo|logical
+int|Harry Styles|Matilda
+int|Harry Styles|Music for a Sushi Restaurant
+int|Harry Styles|Kiwi
+int|Harry Styles|Lights Up
+int|Harry Styles|Treat People With Kindness
+int|Harry Styles|Daylight
+int|Harry Styles|Satellite
+int|Harry Styles|Sweet Creature
+int|Sabrina Carpenter|Bed Chem
+int|Sabrina Carpenter|Juno
+int|Sabrina Carpenter|Tears
+int|Sabrina Carpenter|Because I Liked a Boy
+int|Sabrina Carpenter|Sue Me
+int|Chappell Roan|Femininomenon
+int|Chappell Roan|Casual
+int|Chappell Roan|Red Wine Supernova
+int|Chappell Roan|The Subway
+int|Gracie Abrams|I Love You, I'm Sorry
+int|Gracie Abrams|Close To You
+int|Gracie Abrams|Risk
+int|Benson Boone|Slow It Down
+int|Benson Boone|Ghost Town
+int|Benson Boone|Mystical Magical
+int|Benson Boone|Sorry I'm Here For Someone Else
+int|Benson Boone|In the Stars
+int|Teddy Swims|The Door
+int|Teddy Swims|Bad Dreams
+int|Hozier|Cherry Wine
+int|Hozier|Someone New
+int|Tate McRae|you broke me first
+int|Tate McRae|exes
+int|Tate McRae|Sports car
+int|Tate McRae|Just Keep Watching
+int|Tate McRae|2 hands
+int|Tate McRae|run for the hills
+int|Tate McRae|she's all i wanna be
+int|Lady Gaga|The Edge of Glory
+int|Lady Gaga|Marry the Night
+int|Lady Gaga|Million Reasons
+int|Lady Gaga|Stupid Love
+int|Lady Gaga|Always Remember Us This Way
+int|Lady Gaga|Disease
+int|Bruno Mars|Versace on the Floor
+int|Bruno Mars|Finesse
+int|Bruno Mars|It Will Rain
+int|Bruno Mars|Marry You
+int|Bruno Mars|Gorilla
+int|B.o.B|Nothin' on You
+int|B.o.B|Airplanes
+int|Travie McCoy|Billionaire
+int|Silk Sonic|Smokin Out The Window
+int|Coldplay|Higher Power
+int|Coldplay|My Universe
+int|Coldplay|Orphans
+int|Coldplay|feelslikeimfallinginlove
+int|Coldplay|Every Teardrop Is a Waterfall
+int|Coldplay|Magic
+int|Coldplay|Up&Up
+int|Coldplay|Charlie Brown
+int|Coldplay|Princess of China
+int|Imagine Dragons|Whatever It Takes
+int|Imagine Dragons|Birds
+int|Imagine Dragons|Sharks
+int|Imagine Dragons|Bad Liar
+int|Imagine Dragons|Follow You
+int|Imagine Dragons|Wrecked
+int|Imagine Dragons|Eyes Closed
+int|Maroon 5|Daylight
+int|Maroon 5|Love Somebody
+int|Maroon 5|Don't Wanna Know
+int|Maroon 5|Cold
+int|Maroon 5|What Lovers Do
+int|Maroon 5|Beautiful Mistakes
+int|Maroon 5|Wait
+int|Maroon 5|One More Night
+int|Maroon 5|Misery
+int|OneRepublic|Love Runs Out
+int|OneRepublic|If I Lose Myself
+int|OneRepublic|Rescue Me
+int|OneRepublic|Run
+int|OneRepublic|Sunshine
+int|OneRepublic|Wanted
+int|OneRepublic|West Coast
+int|Justin Bieber|Company
+int|Justin Bieber|Where Are Ü Now
+int|Justin Bieber|Purpose
+int|Justin Bieber|Holy
+int|Justin Bieber|Lonely
+int|Justin Bieber|Anyone
+int|Justin Bieber|Hold On
+int|Justin Bieber|DAISIES
+int|Justin Bieber|Mistletoe
+int|Justin Bieber|As Long As You Love Me
+int|Justin Bieber|Beauty And A Beat
+int|Justin Bieber|Never Say Never
+int|Justin Bieber|Somebody to Love
+int|Shawn Mendes|Wonder
+int|Shawn Mendes|If I Can't Have You
+int|Shawn Mendes|Lost in Japan
+int|Shawn Mendes|Life of the Party
+int|Shawn Mendes|Nervous
+int|Camila Cabello|Bam Bam
+int|Camila Cabello|Don't Go Yet
+int|Camila Cabello|Consequences
+int|Camila Cabello|Liar
+int|Camila Cabello|My Oh My
+int|Camila Cabello|I Luv It
+int|Fifth Harmony|Work from Home
+int|Fifth Harmony|Worth It
+int|Fifth Harmony|BO$$
+int|Selena Gomez|Good for You
+int|Selena Gomez|Kill Em With Kindness
+int|Selena Gomez|Bad Liar
+int|Selena Gomez|Back To You
+int|Selena Gomez|Single Soon
+int|Selena Gomez|Love On
+int|BLACKPINK|Ice Cream
+int|Megan Thee Stallion|Body
+int|Megan Thee Stallion|Mamushi
+int|Megan Thee Stallion|Thot Shit
+int|Megan Thee Stallion|HISS
+int|Cardi B|Up
+int|Cardi B|Money
+int|Cardi B|Please Me
+int|Cardi B|Enough (Miami)
+int|Nicki Minaj|Super Freaky Girl
+int|Nicki Minaj|Barbie World
+int|Nicki Minaj|Moment 4 Life
+int|Nicki Minaj|Bed
+int|Nicki Minaj|Chun-Li
+int|Ice Spice|Munch (Feelin' U)
+int|Ice Spice|Princess Diana
+int|Ice Spice|Deli
+int|PinkPantheress|Boy's a liar Pt. 2
+int|PinkPantheress|Pain
+int|PinkPantheress|Just for me
+int|PinkPantheress|Illegal
+int|Jack Harlow|WHATS POPPIN
+int|Jack Harlow|Lovin On Me
+int|Lil Uzi Vert|XO Tour Llif3
+int|Lil Uzi Vert|Just Wanna Rock
+int|Lil Baby|Drip Too Hard
+int|Lil Baby|Yes Indeed
+int|Lil Baby|Sum 2 Prove
+int|Juice WRLD|Lucid Dreams
+int|Juice WRLD|All Girls Are The Same
+int|Juice WRLD|Robbery
+int|Juice WRLD|Wishing Well
+int|Juice WRLD|Legends
+int|XXXTENTACION|SAD!
+int|XXXTENTACION|Moonlight
+int|XXXTENTACION|changes
+int|XXXTENTACION|Jocelyn Flores
+int|XXXTENTACION|Look At Me!
+int|Mac Miller|Self Care
+int|Mac Miller|Good News
+int|Future|Mask Off
+int|Future|WAIT FOR U
+int|21 Savage|a lot
+int|21 Savage|Bank Account
+int|21 Savage|redrum
+int|J. Cole|No Role Modelz
+int|J. Cole|MIDDLE CHILD
+int|Lil Wayne|Lollipop
+int|Lil Wayne|A Milli
+int|Kanye West|Carnival
+int|Kanye West|Father Stretch My Hands Pt. 1
+int|Kanye West|Ultralight Beam
+int|Kanye West|Famous
+int|Kanye West|Black Skinhead
+int|Kanye West|Mercy
+int|Childish Gambino|Redbone
+int|Childish Gambino|This Is America
+int|Childish Gambino|3005
+int|Kid Cudi|Day 'N' Nite
+int|Kid Cudi|Pursuit of Happiness
+int|Macklemore & Ryan Lewis|Thrift Shop
+int|Macklemore & Ryan Lewis|Can't Hold Us
+int|Macklemore & Ryan Lewis|Downtown
+int|Macklemore & Ryan Lewis|Same Love
+int|Macklemore|Glorious
+int|Logic|1-800-273-8255
+int|Khalid|Location
+int|Khalid|Young Dumb & Broke
+int|Khalid|Talk
+int|Khalid|Better
+int|Khalid|Love Lies
+int|Frank Ocean|Thinkin Bout You
+int|Frank Ocean|Pink + White
+int|Frank Ocean|Nights
+int|Frank Ocean|Lost
+int|Frank Ocean|Ivy
+int|Daniel Caesar|Best Part
+int|Daniel Caesar|Get You
+int|Steve Lacy|Bad Habit
+int|Tyler, The Creator|EARFQUAKE
+int|Tyler, The Creator|See You Again
+int|Tyler, The Creator|NEW MAGIC WAND
+int|Tyler, The Creator|Sticky
+int|Kali Uchis|telepatía
+int|Kali Uchis|After The Storm
+int|Kali Uchis|Moonlight
+int|Rihanna|Love On The Brain
+int|Rihanna|Kiss It Better
+int|Rihanna|FourFiveSeconds
+int|Rihanna|Bitch Better Have My Money
+int|Rihanna|Lift Me Up
+int|Rihanna|Cheers (Drink to That)
+int|Rihanna|Man Down
+int|Rihanna|California King Bed
+int|Rihanna|Te Amo
+int|Beyoncé|TEXAS HOLD 'EM
+int|Beyoncé|BREAK MY SOUL
+int|Beyoncé|Partition
+int|Beyoncé|XO
+int|Beyoncé|Countdown
+int|Beyoncé|Best Thing I Never Had
+int|Beyoncé|Hold Up
+int|Beyoncé|Sorry
+int|Beyoncé|7/11
+int|Beyoncé|Flawless
+int|Adele|Oh My God
+int|Adele|Water Under the Bridge
+int|Adele|Send My Love (To Your New Lover)
+int|Adele|Love In The Dark
+int|Adele|Turning Tables
+int|Sam Smith|Lay Me Down
+int|Sam Smith|How Do You Sleep?
+int|Sam Smith|Promises
+int|Sam Smith|Fire on Fire
+int|Sam Smith|Diamonds
+int|Lewis Capaldi|Hold Me While You Wait
+int|Lewis Capaldi|Wish You The Best
+int|Lewis Capaldi|Pointless
+int|George Ezra|Hold My Girl
+int|George Ezra|Listen to the Man
+int|George Ezra|Anyone for You (Tiger Lily)
+int|Calum Scott|Dancing On My Own
+int|Calum Scott|You Are The Reason
+int|Calum Scott|Biblical
+int|Dean Lewis|Be Alright
+int|Dean Lewis|How Do I Say Goodbye
+int|Dean Lewis|Waves
+int|Rag'n'Bone Man|Skin
+int|Sigala|Easy Love
+int|Sigala|Sweet Lovin'
+int|Jonas Blue|Fast Car
+int|Jonas Blue|Mama
+int|Jonas Blue|Perfect Strangers
+int|Jonas Blue|Rise
+int|Joel Corry|Head & Heart
+int|Joel Corry|Sorry
+int|Becky Hill|Remember
+int|Becky Hill|Gecko (Overdrive)
+int|Jax Jones|You Don't Know Me
+int|Jax Jones|Instruction
+int|Jax Jones|Breathe
+int|Jax Jones|Ring Ring
+int|Anne-Marie|2002
+int|Anne-Marie|Ciao Adios
+int|Anne-Marie|FRIENDS
+int|Anne-Marie|Alarm
+int|Anne-Marie|Birthday
+int|Rita Ora|Your Song
+int|Rita Ora|Anywhere
+int|Rita Ora|Let You Love Me
+int|Rita Ora|I Will Never Let You Down
+int|Rita Ora|Hot Right Now
+int|Jess Glynne|Hold My Hand
+int|Jess Glynne|Don't Be So Hard On Yourself
+int|Jess Glynne|Thursday
+int|Jess Glynne|I'll Be There
+int|Ellie Goulding|Lights
+int|Ellie Goulding|Burn
+int|Ellie Goulding|Love Me Like You Do
+int|Ellie Goulding|Starry Eyed
+int|Ellie Goulding|Still Falling For You
+int|Ellie Goulding|Easy Lover
+int|Charli xcx|Boom Clap
+int|Charli xcx|Break the Rules
+int|Charli xcx|Boys
+int|Charli xcx|360
+int|Charli xcx|Apple
+int|Charli xcx|Speed Drive
+int|Charli xcx|Guess
+int|Charli xcx|Von dutch
+int|Icona Pop|I Love It
+int|Rudimental|Feel the Love
+int|Rudimental|Waiting All Night
+int|Rudimental|These Days
+int|Clean Bandit|Solo
+int|Clean Bandit|Tears
+int|Calvin Harris|Slide
+int|Calvin Harris|Miracle
+int|Calvin Harris|Under Control
+int|Calvin Harris|I Need Your Love
+int|Calvin Harris|Sweet Nothing
+int|Calvin Harris|Thinking About You
+int|Calvin Harris|My Way
+int|David Guetta|Bad
+int|David Guetta|Shot Me Down
+int|David Guetta|Baby Don't Hurt Me
+int|David Guetta|Crazy What Love Can Do
+int|David Guetta|Where Them Girls At
+int|David Guetta|Turn Me On
+int|David Guetta|Little Bad Girl
+int|David Guetta|Who's That Chick?
+int|David Guetta|Gettin' Over You
+int|David Guetta|2U
+int|David Guetta|Flames
+int|David Guetta|Don't Leave Me Alone
+int|David Guetta|Say My Name
+int|Avicii|I Could Be the One
+int|Avicii|You Make Me
+int|Avicii|Lonely Together
+int|Avicii|SOS
+int|Avicii|Fade Into Darkness
+int|Avicii|Silhouettes
+int|Avicii|For a Better Day
+int|Avicii|Broken Arrows
+int|Kygo|Higher Love
+int|Kygo|Carry On
+int|Kygo|Here for You
+int|Kygo|Stay
+int|Kygo|Born to Be Yours
+int|Kygo|Remind Me to Forget
+int|Martin Garrix|Summer Days
+int|Martin Garrix|There for You
+int|Martin Garrix|High on Life
+int|Martin Garrix|Don't Look Down
+int|Alesso|Heroes (we could be)
+int|Alesso|Calling (Lose My Mind)
+int|Zedd|Clarity
+int|Zedd|Stay the Night
+int|Zedd|The Middle
+int|Zedd|Stay
+int|Zedd|Beautiful Now
+int|Zedd|I Want You to Know
+int|Marshmello|Alone
+int|Marshmello|FRIENDS
+int|Marshmello|Silence
+int|Marshmello|Here With Me
+int|Marshmello|Summer
+int|The Chainsmokers|#SELFIE
+int|The Chainsmokers|Takeaway
+int|The Chainsmokers|Sick Boy
+int|The Chainsmokers|All We Know
+int|The Chainsmokers|High
+int|The Chainsmokers|Who Do You Love
+int|Major Lazer|Light It Up
+int|Major Lazer|Know No Better
+int|Major Lazer|Run Up
+int|Major Lazer|Watch Out For This (Bumaye)
+int|Major Lazer|Particula
+int|DJ Snake|Magenta Riddim
+int|DJ Snake|Disco Maghreb
+int|DJ Snake|SG
+int|DJ Snake|You Know You Like It
+int|DJ Snake|A Different Way
+int|Robin Schulz|Headlights
+int|Robin Schulz|OK
+int|Robin Schulz|Shed a Light
+int|Robin Schulz|Sun Goes Down
+int|Lost Frequencies|Where Are You Now
+int|Lost Frequencies|Rise
+int|Lost Frequencies|Melody
+int|Klangkarussell|Sonnentanz (Sun Don't Shine)
+int|Alle Farben|Supergirl
+int|Ofenbach|Head Shoulders Knees & Toes
+int|Ofenbach|Overdrive
+int|Ofenbach|Wasted Love
+int|Kungs|Don't You Know
+int|Kungs|Clap Your Hands
+int|Kungs|Lipstick
+int|Feder|Goodbye
+int|Synapson|All in You
+int|Møme|Aloha
+int|Bakermat|One Day (Vandaag)
+int|Charlotte Cardin|Feel Good
+int|Purple Disco Machine|Hypnotized
+int|Purple Disco Machine|Dopamine
+int|Purple Disco Machine|In the Dark
+int|Purple Disco Machine|Fireworks
+int|Tiësto|The Business
+int|Tiësto|Red Lights
+int|Tiësto|10:35
+int|Tiësto|Wasted
+int|Tiësto|Lay Low
+int|MEDUZA|Piece Of Your Heart
+int|MEDUZA|Lose Control
+int|MEDUZA|Paradise
+int|Regard|Ride It
+int|SAINt JHN|Roses
+int|Topic|Breaking Me
+int|Surf Mesa|ily (i love you baby)
+int|Riton|Friday
+int|Tion Wayne|Body
+int|Central Cee|Doja
+int|Central Cee|Sprinter
+int|Central Cee|BAND4BAND
+int|Central Cee|Obsessed With You
+int|Central Cee|Let Go
+int|Stormzy|Vossi Bop
+int|Stormzy|Own It
+int|Stormzy|Big For Your Boots
+int|Stormzy|Shut Up
+int|AJ Tracey|Ladbroke Grove
+int|Burna Boy|Last Last
+int|Burna Boy|Ye
+int|Burna Boy|On The Low
+int|Burna Boy|City Boys
+int|Burna Boy|Kilometre
+int|Wizkid|Essence
+int|Wizkid|Come Closer
+int|Wizkid|Ojuelegba
+int|Rema|Dumebi
+int|Rema|Charm
+int|Rema|Ozeba
+int|Ayra Starr|Rush
+int|Ayra Starr|Commas
+int|CKay|love nwantiti (ah ah ah)
+int|Tems|Free Mind
+int|Tems|Me & U
+int|Tems|Love Me JeJe
+int|Asake|Lonely At The Top
+int|Tyla|Truth or Dare
+int|Tyla|PUSH 2 START
+int|Tyla|CHANEL
+int|Master KG|Jerusalema
+int|Kizz Daniel|Buga (Lo Lo Lo)
+int|Davido|FALL
+int|Davido|UNAVAILABLE
+int|Fireboy DML|Peru
+int|Bad Bunny|Monaco
+int|Bad Bunny|Ojitos Lindos
+int|Bad Bunny|Efecto
+int|Bad Bunny|Dákiti
+int|Bad Bunny|Yo Perreo Sola
+int|Bad Bunny|Safaera
+int|Bad Bunny|LA CANCIÓN
+int|Bad Bunny|Moscow Mule
+int|Bad Bunny|Neverita
+int|Bad Bunny|Un x100to
+int|Bad Bunny|WHERE SHE GOES
+int|Bad Bunny|BAILE INoLVIDABLE
+int|Bad Bunny|NUEVAYoL
+int|Bad Bunny|VOY A LLeVARTE PA PR
+int|Bad Bunny|EoO
+int|Bad Bunny|Vete
+int|Bad Bunny|Si Veo a Tu Mamá
+int|Bad Bunny|MIA
+int|J Balvin|Ginza
+int|J Balvin|Ay Vamos
+int|J Balvin|Safari
+int|J Balvin|X (EQUIS)
+int|J Balvin|Morado
+int|J Balvin|Rojo
+int|J Balvin|In Da Getto
+int|Karol G|BICHOTA
+int|Karol G|MAMIII
+int|Karol G|TQG
+int|Karol G|Si Antes Te Hubiera Conocido
+int|Karol G|QLONA
+int|Karol G|Gatúbela
+int|Eslabon Armado|Ella Baila Sola
+int|Peso Pluma|LADY GAGA
+int|Yng Lvcas|La Bebe (Remix)
+int|Bizarrap|Peso Pluma: Bzrp Music Sessions, Vol. 55
+int|Bizarrap|Shakira: Bzrp Music Sessions, Vol. 53
+int|Bizarrap|Quevedo: Bzrp Music Sessions, Vol. 52
+int|Quevedo|Columbia
+int|Quevedo|Playa del Inglés
+int|Rauw Alejandro|Todo de Ti
+int|Rauw Alejandro|Desesperados
+int|Rauw Alejandro|Lokera
+int|Rauw Alejandro|Punto 40
+int|Feid|Normal
+int|Feid|Classy 101
+int|Feid|LUNA
+int|Myke Towers|LALA
+int|Myke Towers|Diosa
+int|Ozuna|Te Boté
+int|Ozuna|Baila Baila Baila
+int|Ozuna|Hasta Que Dios Diga
+int|Natti Natasha|Criminal
+int|Maluma|Hawái
+int|Maluma|Felices los 4
+int|Maluma|Corazón
+int|Maluma|Borró Cassette
+int|Maluma|Sobrio
+int|Maluma|Coco Loco
+int|Nicky Jam|El Perdón
+int|Nicky Jam|Hasta el Amanecer
+int|Nicky Jam|X
+int|Luis Fonsi|Échame La Culpa
+int|Daddy Yankee|Con Calma
+int|Daddy Yankee|Dura
+int|Daddy Yankee|Limbo
+int|Daddy Yankee|Shaky Shaky
+int|Daddy Yankee|Problema
+int|Anuel AA|China
+int|Sebastián Yatra|Tacones Rojos
+int|Sebastián Yatra|Pareja del Año
+int|Sebastián Yatra|Traicionera
+int|Carlos Vives|Robarte un Beso
+int|Carlos Vives|La Bicicleta
+int|Shakira|Te Felicito
+int|Shakira|Me Enamoré
+int|Shakira|Can't Remember to Forget You
+int|Shakira|Dare (La La La)
+int|Shakira|Loca
+int|Shakira|Rabiosa
+int|Shakira|Copa Vacía
+int|Shakira|Soltera
+int|Rosalía|Con Altura
+int|Rosalía|LA FAMA
+int|Rosalía|Saoko
+int|Rosalía|BIZCOCHITO
+int|Rosalía|TKN
+int|Rosalía|Berghain
+int|Becky G|Mayores
+int|Becky G|Sin Pijama
+int|Becky G|Shower
+int|Camilo|Vida de Rico
+int|Camilo|Tutu
+int|Enrique Iglesias|SUBEME LA RADIO
+int|Enrique Iglesias|Duele el Corazón
+int|Enrique Iglesias|I Like It
+int|Enrique Iglesias|Tonight (I'm Lovin' You)
+int|Pitbull|Fireball
+int|Pitbull|Don't Stop the Party
+int|Pitbull|International Love
+int|Pitbull|Time of Our Lives
+int|Alexandra Stan|Mr. Saxobeat
+int|INNA|Hot
+int|INNA|Sun Is Up
+int|Edward Maya|Stereo Love
+int|Mohombi|Bumpy Ride
+int|Yolanda Be Cool|We No Speak Americano
+int|Sean Kingston|Beautiful Girls
+int|Sean Kingston|Fire Burning
+int|Iyaz|Replay
+int|Jay Sean|Down
+int|Far East Movement|Like a G6
+int|3OH!3|Don't Trust Me
+int|Cobra Starship|Good Girls Go Bad
+int|Mike Posner|Cooler Than Me
+int|Hot Chelle Rae|Tonight Tonight
+int|Neon Trees|Everybody Talks
+int|Neon Trees|Animal
+int|Gym Class Heroes|Stereo Hearts
+int|The Script|Hall of Fame
+int|The Script|Breakeven
+int|The Script|The Man Who Can't Be Moved
+int|The Script|Superheroes
+int|Carly Rae Jepsen|Call Me Maybe
+int|Carly Rae Jepsen|I Really Like You
+int|Carly Rae Jepsen|Run Away With Me
+int|Owl City|Good Time
+int|Christina Perri|Jar of Hearts
+int|Bastille|Good Grief
+int|Bastille|Things We Lost in the Fire
+int|Bastille|Of the Night
+int|The Lumineers|Sleep On the Floor
+int|The Lumineers|Cleopatra
+int|Of Monsters and Men|Dirty Paws
+int|Kodaline|All I Want
+int|Kodaline|High Hopes
+int|The 1975|Somebody Else
+int|The 1975|Chocolate
+int|The 1975|The Sound
+int|The 1975|Love It If We Made It
+int|The 1975|About You
+int|The 1975|I'm In Love With You
+int|Glass Animals|Gooey
+int|Cage the Elephant|Cigarette Daydreams
+int|Cage the Elephant|Come a Little Closer
+int|Cage the Elephant|Ain't No Rest for the Wicked
+int|alt-J|Breezeblocks
+int|alt-J|Left Hand Free
+int|alt-J|Tessellate
+int|Florence + the Machine|Spectrum
+int|Florence + the Machine|Hunger
+int|Florence + the Machine|Ship To Wreck
+int|Florence + the Machine|No Light, No Light
+int|Lorde|Liability
+int|Lorde|Perfect Places
+int|Lorde|Solar Power
+int|Lorde|What Was That
+int|Lana Del Rey|Doin' Time
+int|Lana Del Rey|Love
+int|Lana Del Rey|Say Yes To Heaven
+int|Lana Del Rey|Chemtrails Over The Country Club
+int|Lana Del Rey|Ride
+int|Lana Del Rey|National Anthem
+int|Lana Del Rey|Brooklyn Baby
+int|Lana Del Rey|Dark Paradise
+int|Lana Del Rey|Cinnamon Girl
+int|Lana Del Rey|Henry, come on
+int|Halsey|Bad At Love
+int|Halsey|Colors
+int|Halsey|Graveyard
+int|Halsey|Now or Never
+int|Lauv|I Like Me Better
+int|Lauv|Paris in the Rain
+int|Alec Benjamin|Let Me Down Slowly
+int|Conan Gray|Heather
+int|Conan Gray|Maniac
+int|Joji|Glimpse of Us
+int|Joji|SLOW DANCING IN THE DARK
+int|Joji|Sanctuary
+int|Rex Orange County|Loving Is Easy
+int|Cigarettes After Sex|Apocalypse
+int|Cigarettes After Sex|Sweet
+int|Cigarettes After Sex|K.
+int|Mitski|My Love Mine All Mine
+int|Mitski|Washing Machine Heart
+int|Phoebe Bridgers|Motion Sickness
+int|Phoebe Bridgers|Kyoto
+int|Clairo|Sofia
+int|Clairo|Bags
+int|beabadoobee|Glue Song
+int|beabadoobee|Coffee
+int|d4vd|Romantic Homicide
+int|d4vd|Here With Me
+int|Djo|End of Beginning
+int|Noah Kahan|Dial Drunk
+int|Zach Bryan|I Remember Everything
+int|Morgan Wallen|Last Night
+int|Morgan Wallen|Whiskey Glasses
+int|Morgan Wallen|Love Somebody
+int|Morgan Wallen|Wasted On You
+int|Luke Combs|Fast Car
+int|Luke Combs|Beautiful Crazy
+int|Shaboozey|A Bar Song (Tipsy)
+int|Tones and I|Never Seen the Rain
+int|Tones and I|Fly Away
+int|Tom Grennan|Little Bit of Love
+int|Sam Ryder|SPACE MAN
+int|Måneskin|SUPERMODEL
+int|Måneskin|THE LONELIEST
+int|Måneskin|GOSSIP
+int|Måneskin|MAMMAMIA
+int|Duncan Laurence|Arcade
+int|Netta|TOY
+int|Käärijä|Cha Cha Cha
+int|Nemo|The Code
+int|Baby Lasagna|Rim Tim Tagi Dim
+int|Mahmood|Soldi
+int|JJ|Wasted Love
+int|BTS|Permission to Dance
+int|BTS|Boy With Luv
+int|BTS|FAKE LOVE
+int|BTS|Life Goes On
+int|BTS|IDOL
+int|BTS|DNA
+int|BTS|Spring Day
+int|BTS|Yet To Come
+int|BLACKPINK|DDU-DU DDU-DU
+int|BLACKPINK|How You Like That
+int|BLACKPINK|Kill This Love
+int|BLACKPINK|Pink Venom
+int|BLACKPINK|Shut Down
+int|BLACKPINK|Lovesick Girls
+int|BLACKPINK|BOOMBAYAH
+int|BLACKPINK|As If It's Your Last
+int|BLACKPINK|JUMP
+int|ROSÉ|On The Ground
+int|ROSÉ|toxic till the end
+int|ROSÉ|number one girl
+int|LISA|MONEY
+int|LISA|LALISA
+int|LISA|ROCKSTAR
+int|LISA|New Woman
+int|LISA|Born Again
+int|JENNIE|SOLO
+int|JENNIE|Mantra
+int|JENNIE|like JENNIE
+int|JENNIE|ExtraL
+int|Jung Kook|Standing Next to You
+int|Jung Kook|3D
+int|Jimin|Like Crazy
+int|Jimin|Who
+int|NewJeans|Super Shy
+int|NewJeans|OMG
+int|NewJeans|Ditto
+int|NewJeans|Hype Boy
+int|NewJeans|ETA
+int|NewJeans|How Sweet
+int|Stray Kids|S-Class
+int|Stray Kids|LALALALA
+int|Stray Kids|God's Menu
+int|Stray Kids|MANIAC
+int|Stray Kids|Chk Chk Boom
+int|TWICE|TT
+int|TWICE|FANCY
+int|TWICE|Strategy
+int|aespa|Supernova
+int|aespa|Next Level
+int|aespa|Whiplash
+int|aespa|Spicy
+int|IVE|LOVE DIVE
+int|IVE|I AM
+int|IVE|After LIKE
+int|LE SSERAFIM|ANTIFRAGILE
+int|LE SSERAFIM|UNFORGIVEN
+int|LE SSERAFIM|Perfect Night
+int|LE SSERAFIM|EASY
+int|LE SSERAFIM|Smart
+int|(G)I-DLE|Queencard
+int|(G)I-DLE|TOMBOY
+int|(G)I-DLE|Nxde
+int|ITZY|WANNABE
+int|ITZY|DALLA DALLA
+int|Red Velvet|Psycho
+int|Red Velvet|Red Flavor
+int|EXO|Love Shot
+int|BIGBANG|BANG BANG BANG
+int|BIGBANG|FANTASTIC BABY
+int|PSY|Gentleman
+int|KATSEYE|Gnarly
+int|KATSEYE|Touch
+int|KATSEYE|Gabriela
+int|HUNTR/X|Golden
+int|Saja Boys|Soda Pop
+int|Saja Boys|Your Idol
+int|FIFTY FIFTY|Cupid
+int|Kenshi Yonezu|KICK BACK
+int|Kenshi Yonezu|Lemon
+int|YOASOBI|Idol
+int|Katy Perry|Chained to the Rhythm
+int|Katy Perry|Swish Swish
+int|Katy Perry|Never Really Over
+int|Katy Perry|Birthday
+int|Katy Perry|Unconditionally
+int|Katy Perry|This Is How We Do
+int|Katy Perry|Daisies
+int|Katy Perry|Woman's World
+int|Miley Cyrus|Used To Be Young
+int|Miley Cyrus|Prisoner
+int|Miley Cyrus|Angels Like You
+int|Miley Cyrus|Plastic Hearts
+int|Miley Cyrus|Slide Away
+int|Miley Cyrus|Mother's Daughter
+int|Miley Cyrus|Adore You
+int|Miley Cyrus|River
+int|Meghan Trainor|All About That Bass
+int|Meghan Trainor|Lips Are Movin
+int|Meghan Trainor|Dear Future Husband
+int|Meghan Trainor|NO
+int|Meghan Trainor|Me Too
+int|Meghan Trainor|Made You Look
+int|Little Mix|Sweet Melody
+int|Little Mix|Woman Like Me
+int|Little Mix|Power
+int|Little Mix|Hair
+int|Little Mix|Salute
+int|Little Mix|Move
+int|Little Mix|DNA
+int|Little Mix|Love Me Like You
+int|One Direction|You & I
+int|One Direction|Perfect
+int|One Direction|History
+int|One Direction|Kiss You
+int|One Direction|Diana
+int|One Direction|Midnight Memories
+int|Niall Horan|Slow Hands
+int|Niall Horan|This Town
+int|Niall Horan|Heaven
+int|Niall Horan|Nice To Meet Ya
+int|ZAYN|PILLOWTALK
+int|ZAYN|Dusk Till Dawn
+int|Liam Payne|Strip That Down
+int|5 Seconds of Summer|Youngblood
+int|5 Seconds of Summer|She Looks So Perfect
+int|5 Seconds of Summer|Teeth
+int|5 Seconds of Summer|Easier
+int|Jonas Brothers|Sucker
+int|Jonas Brothers|Only Human
+int|Jonas Brothers|Cool
+int|Nick Jonas|Jealous
+int|Nick Jonas|Chains
+int|Demi Lovato|Confident
+int|Demi Lovato|Stone Cold
+int|Demi Lovato|Give Your Heart a Break
+int|Demi Lovato|Skyscraper
+int|Demi Lovato|Tell Me You Love Me
+int|Demi Lovato|I Love Me
+int|Hailee Steinfeld|Starving
+int|Hailee Steinfeld|Love Myself
+int|Hailee Steinfeld|Most Girls
+int|Julia Michaels|Issues
+int|Bebe Rexha|I Got You
+int|Bebe Rexha|Last Hurrah
+int|Alessia Cara|Scars To Your Beautiful
+int|Alessia Cara|Here
+int|Alessia Cara|Wild Things
+int|Rachel Platten|Fight Song
+int|Andy Grammer|Honey, I'm Good.
+int|Jason Derulo|Wiggle
+int|Jason Derulo|Trumpets
+int|Jason Derulo|The Other Side
+int|Jason Derulo|In My Head
+int|Jason Derulo|Take You Dancing
+int|Kesha|Praying
+int|Iggy Azalea|Fancy
+int|Iggy Azalea|Black Widow
+int|Sia|Snowman
+int|Sia|Move Your Body
+int|Sia|Never Give Up
+int|Sia|Bird Set Free
+int|Zara Larsson|Ain't My Fault
+int|Zara Larsson|Ruin My Life
+int|Zara Larsson|So Good
+int|Zara Larsson|Midnight Sun
+int|Tove Lo|Talking Body
+int|Tove Lo|Cool Girl
+int|Ava Max|Salt
+int|Ava Max|My Head & My Heart
+int|Normani|Motivation
+int|Charlie Puth|How Long
+int|Charlie Puth|Done for Me
+int|Charlie Puth|Marvin Gaye
+int|Charlie Puth|Left and Right
+int|Charlie Puth|Dangerously
+int|James Bay|Hold Back the River
+int|James Bay|Let It Go
+int|gnash|i hate u, i love u
+int|Lukas Graham|7 Years
+int|Lukas Graham|Mama Said
+int|Fitz and The Tantrums|HandClap
+int|X Ambassadors|Renegades
+int|X Ambassadors|Unsteady
+int|AJR|Bang!
+int|AJR|World's Smallest Violin
+int|AJR|Way Less Sad
+int|twenty one pilots|Car Radio
+int|twenty one pilots|Chlorine
+int|twenty one pilots|Tear in My Heart
+int|twenty one pilots|Lane Boy
+int|twenty one pilots|The Judge
+int|Panic! At The Disco|Hey Look Ma, I Made It
+int|Panic! At The Disco|Victorious
+int|Panic! At The Disco|Death Of A Bachelor
+int|Panic! At The Disco|This Is Gospel
+int|Panic! At The Disco|Emperor's New Clothes
+int|Fall Out Boy|Uma Thurman
+int|Fall Out Boy|Thnks fr th Mmrs
+int|Fall Out Boy|The Phoenix
+int|Fall Out Boy|Immortals
+int|Fall Out Boy|Dance, Dance
+int|Paramore|Ain't It Fun
+int|Paramore|Hard Times
+int|Paramore|The Only Exception
+int|Paramore|This Is Why
+int|Muse|Madness
+int|Muse|Psycho
+int|Royal Blood|Figure It Out
+int|The Black Keys|Gold on the Ceiling
+int|The Black Keys|Howlin' for You
+int|Linkin Park|The Emptiness Machine
+int|Linkin Park|Heavy Is the Crown
+int|Linkin Park|BURN IT DOWN
+int|Linkin Park|CASTLE OF GLASS
+int|Linkin Park|Iridescent
+int|Linkin Park|Waiting for the End
+int|Linkin Park|Leave Out All the Rest
+int|Linkin Park|Shadow of the Day
+int|Bring Me The Horizon|Can You Feel My Heart
+int|Bring Me The Horizon|Throne
+int|Ghost|Mary On A Cross
+int|Ghost|Square Hammer
+int|Disturbed|The Sound of Silence
+int|Rammstein|Du hast
+int|Rammstein|Sonne
+int|Rammstein|Engel
+int|Rammstein|DEUTSCHLAND
+int|Rammstein|Ich will
+int|Rammstein|Mein Herz brennt
+int|Gorillaz|Humility
+int|Gorillaz|Stylo
+int|Tame Impala|Borderline
+int|Tame Impala|Eventually
+int|Tame Impala|New Person, Same Old Mistakes
+int|Two Door Cinema Club|Undercover Martyn
+int|Foals|My Number
+int|Kasabian|Fire
+int|Kasabian|Club Foot
+int|Lilly Wood & The Prick|Prayer in C
+int|Myles Smith|Nice To Meet You
+int|Alex Warren|Carry You Home
+int|Sombr|back to friends
+int|Sombr|undressed
+int|Lola Young|Messy
+int|Doechii|Anxiety
+int|Doechii|DENIAL IS A RIVER
+int|Tommy Richman|MILLION DOLLAR BABY
+int|Artemas|i like the way you kiss me
+int|Shaboozey|Good News
+int|Ed Sheeran|Old Phone
+int|Tame Impala|Dracula
+int|Olivia Dean|Man I Need
+int|Olivia Dean|So Easy (To Fall In Love)
+int|RAYE|WHERE IS MY HUSBAND!
+int|Calvin Harris|Desire
+int|Jessie Murph|Blue Strips
+int|Leon Thomas|MUTT
+int|Chappell Roan|The Giver
+int|Justin Bieber|YUKON
+int|Lizzo|Everybody's Gay
+fr|Theodora|Fashion Designa
+fr|Theodora|Ils me rient tous au nez
+fr|Disiz|Melodrama
+fr|Squeezie|Top 1
+fr|Gazo|Celine 3x
+fr|Ninho|Eurostar
+fr|Soolking|Casanova
+fr|Dadju|I Love You
+fr|Heuss L'Enfoiré|Moulaga
+fr|Gambi|Popopop
+fr|Gambi|Dans l'espace
+fr|Rim'K|Air Max
+fr|Bosh|Djomb
+fr|Alonzo|Tout va bien
+fr|Grand Corps Malade|Mais je t'aime
+fr|Camille Lellouche|N'insiste pas
+fr|Lous and the Yakuza|Dilemme
+fr|Emma Peters|Clandestina
+fr|Bilal Hassani|Roi
+fr|Gims|Seya
+fr|Werenoi|Solitaire
+fr|Werenoi|Chemin d'or
+fr|Josman|J'aime bien
+fr|PLK|Pas les mêmes
+fr|SCH|Otto
+fr|Franglish|My Salsa
+fr|Philippe Katerine|Nu
+fr|Kalash|Mwaka Moon
+fr|Slimane|Le vide
+fr|Calogero|Le hall des départs
+fr|Trois Cafés Gourmands|À nos souvenirs
+fr|Camille Lellouche|Je remercie mon ex
+fr|Lilly Wood and the Prick|Prayer in C
+fr|Ines Reg|Mets du sale
+fr|Gims|Jusqu'ici tout va bien
+fr|Gims|Appelle ta copine
+fr|PNL|Deux frères
+fr|PNL|Onizuka
+fr|PNL|Le monde ou rien
+fr|PNL|91's
+fr|Booba|Petite fille
+fr|SCH|Gomorra
+fr|SCH|Bande organisée
+fr|Vitaa & Slimane|Avant toi
+fr|Vitaa & Slimane|De l'or
+fr|Maes|Distant
+fr|Rnboi|Panneau
+fr|Manau|La tribu de Dana
+fr|J.J. Lionel|La danse des canards
+fr|Jordy|Dur dur d'être bébé !
+fr|Tonton David|Chacun sa route
+fr|Vanessa Paradis|La Seine
+fr|Daniel Balavoine|Je ne suis pas un héros
+fr|Sabine Paturel|Les bêtises
+fr|Thierry Hazard|Le jerk
+fr|Caroline Loeb|C'est la ouate
+fr|Herbert Léonard|Pour le plaisir
+fr|Gilbert Montagné|Sous le soleil des tropiques
+fr|Le Grand Orchestre du Splendid|La salsa du démon
+fr|Jean-Pierre Mader|Macumba
+fr|Stéphanie|Ouragan
+fr|Francis Cabrel|Encore et encore
+fr|Bonnie Tyler & Kareen Antonn|Si demain... (Turn Around)
+fr|Charlelie Couture|Comme un avion sans aile
+fr|Il était une fois|J'ai encore rêvé d'elle
+fr|Richard Cocciante|Le coup de soleil
+fr|Axelle Red|Sensualité
+fr|Michèle Torr|Emmène-moi danser ce soir
+fr|In-Grid|Tu es foutu
+fr|Philippe Lafontaine|Cœur de loup
+fr|HK et les Saltimbanks|On lâche rien
+fr|Marie Myriam|L'oiseau et l'enfant
+fr|Serge Gainsbourg|Je suis venu te dire que je m'en vais
+fr|Anaïs Delva|Libérée, délivrée
+fr|Gjon's Tears|Tout l'univers
+fr|Soso Maness|Petrouchka
+fr|Bramsito|Losa
+fr|Guy Marchand|Destinée
+fr|Mylène Farmer|Les mots
+fr|Gims|Je te pardonne
+fr|Roméo et Juliette|Les rois du monde
+fr|Aya Nakamura|Plus jamais
+fr|Zaho de Sagazan|Tristesse
+fr|Julien Doré|Nous
+fr|Orelsan|L'odeur de l'essence
+fr|Angèle|Flemme
+fr|Imen Es|1ère fois
+fr|Gambi|Hé oh
+fr|Tiakola|Atasanté
+fr|Aya Nakamura|Baby
+fr|SDM|Ce soir
+fr|Werenoi|Guerrier
+int|Taylor Swift|Father Figure
+int|Taylor Swift|Wood
+int|Lady Gaga|The Dead Dance
+int|Bruno Mars|I Just Might
+int|Harry Styles|Aperture
+int|Ravyn Lenae|Love Me Not
+int|Drake|NOKIA
+int|The Weeknd|Timeless
+int|Gunna|fukumean
+int|GloRilla|TGIF
+int|Sexyy Red|SkeeYee
+int|Eminem|Houdini
+int|Fred again..|Jungle
+int|Addison Rae|Diet Pepsi
+int|HUNTR/X|How It's Done
+int|HUNTR/X|What It Sounds Like
+int|Mark Ambor|Belong Together
+int|Kehlani|Folded
+int|Ella Langley|you look like you love me
+int|Morgan Wallen|I'm the Problem
+int|Gigi Perez|Sailor Song
+int|Victoria Monét|On My Mama
+int|Coi Leray|Players
+int|Sombr|12 to 12
+int|Mariah the Scientist|Burning Blue
+int|The Kid LAROI|STAY
+int|Latto|Big Energy
+int|Sabrina Carpenter|When Did You Get Hot?
+int|Doechii|Nosebleeds
+int|Tate McRae|Revolving door
+fr|Aya Nakamura|Hypé
+fr|Aya Nakamura|Daddy chocolat
+fr|Aya Nakamura|Doggy
+fr|Ninho|Zipette
+fr|Werenoi|Piano
+fr|Werenoi|Mélanine
+fr|Gazo|Molly
+fr|Gazo|Drill FR 4
+fr|Tiakola|Gasolina
+fr|Tiakola|Mélo Décalé
+fr|Tiakola|Soza
+fr|SDM|Daddy
+fr|SDM|Ça a commencé
+fr|Josman|Bambi
+fr|Josman|Intro
+fr|Leto|Macaroni
+fr|SCH|Bénef
+fr|Jul|La faille
+fr|Jul|Tibo
+fr|Franglish|Mon bébé
+fr|Franglish|Moula
+fr|Bekar|Pas les mêmes
+fr|La Fève|Mauvais payeur
+fr|Zola|Ouais ouais
+fr|Kalash Criminel|9.3 Sauvagerie
+fr|RnBoi|Sabrina
+fr|Lacrim|Ah bon ?
+fr|Dystinct|Business
+fr|Dystinct|Ya Salam
+fr|Gims|Parisienne
+fr|Gims|Contact
+fr|Kendji Girac|Habibi
+fr|Kendji Girac|Dernier métro
+fr|Santa|Eva
+fr|Santa|Qui a le droit
+fr|Pierre Garnier|Ce soir
+fr|Zaho de Sagazan|Ne te regarde pas
+fr|Zaho de Sagazan|Aspiration
+fr|Lomepal|Tee
+fr|Angèle|Libre
+fr|Angèle|Pieds nus
+fr|Louane|Secret
+fr|Joé Dwèt Filé|Ma fwa
+fr|Héléna|Summer body
+fr|Marine|Ma mélodie
+fr|Benjamin Biolay|Comment est ta peine ?
+fr|Pomme|Les oiseaux
+fr|Jungeli|Ça va aller
+fr|Jok'Air|Kim Kardashian
+fr|Ronisia|Comme moi
+fr|Mister V|Bonne nuit
+fr|Fally Ipupa|Un coup
+fr|Damso|Tout donner
+fr|Nekfeu|Tricheur
+fr|Orelsan|Shonen
+fr|Ziak|Fixette

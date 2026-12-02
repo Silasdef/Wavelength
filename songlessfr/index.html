@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Refrain — Devine la chanson</title>
+  <meta name="description" content="Devine la chanson à partir de quelques fractions de seconde. Chansons françaises et anglaises." />
+  <meta name="theme-color" content="#120d1d" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+
+  <header class="topbar">
+    <button class="icon-btn" id="btn-home" aria-label="Accueil" hidden>
+      <svg viewBox="0 0 24 24"><path d="M15.5 4.5 8 12l7.5 7.5" /></svg>
+    </button>
+    <button class="icon-btn" id="btn-help" aria-label="Comment jouer">?</button>
+    <a class="logo" href="#" id="logo">Refr<span>ai</span>n</a>
+    <button class="icon-btn" id="btn-stats" aria-label="Statistiques">
+      <svg viewBox="0 0 24 24"><path d="M5 20V11M12 20V4M19 20v-6" /></svg>
+    </button>
+  </header>
+
+  <!-- ============ ACCUEIL ============ -->
+  <main class="screen home" id="screen-home">
+    <section class="hero">
+      <div class="eq big" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <h1>Devine la chanson<br /><span>en un dixième de seconde.</span></h1>
+      <p>Écoute un extrait minuscule. Raté ? Il s'allonge. Six essais pour trouver le titre.</p>
+    </section>
+
+    <div class="seg seg-lg" id="mode-seg-home" role="tablist" aria-label="Mode de jeu">
+      <button data-mode="daily" class="active">☀️ Défi du jour</button>
+      <button data-mode="free">♾️ Partie libre</button>
+    </div>
+
+    <div class="rounds-row" id="rounds-row" hidden>
+      <span>Nombre de manches</span>
+      <div class="seg" role="tablist" aria-label="Nombre de manches">
+        <button data-rounds="5">5</button>
+        <button data-rounds="10" class="active">10</button>
+        <button data-rounds="0">∞ Illimité</button>
+      </div>
+    </div>
+
+    <section class="cards">
+      <button class="card card-fr" data-cat="fr">
+        <span class="card-flag">🇫🇷</span>
+        <span class="card-title">Français</span>
+        <span class="card-sub">Piaf, Goldman, Stromae, Aya…</span>
+        <span class="card-meta" data-count="fr"></span>
+      </button>
+      <button class="card card-int" data-cat="int">
+        <span class="card-flag">🇬🇧</span>
+        <span class="card-title">Anglais</span>
+        <span class="card-sub">Queen, Beyoncé, The Weeknd…</span>
+        <span class="card-meta" data-count="int"></span>
+      </button>
+      <button class="card card-all" data-cat="all">
+        <span class="card-flag">🌍</span>
+        <span class="card-title">Les deux</span>
+        <span class="card-sub">Tout le catalogue mélangé</span>
+        <span class="card-meta" data-count="all"></span>
+      </button>
+    </section>
+  </main>
+
+  <!-- ============ JEU ============ -->
+  <main class="screen game" id="screen-game" hidden>
+    <section class="controls">
+      <div class="chips">
+        <span class="chip" id="cat-chip"></span>
+        <div class="seg" id="mode-seg" role="tablist" aria-label="Mode">
+          <button data-mode="daily" class="active">Défi du jour</button>
+          <button data-mode="free">Partie libre</button>
+        </div>
+      </div>
+      <p class="subtitle" id="subtitle"></p>
+      <div class="rounds-dots" id="rounds-dots" hidden></div>
+      <div class="stake" id="stake">
+        <span class="stake-label" id="stake-label">En jeu</span>
+        <span class="stake-val"><b id="stake-val">10 000</b> pts</span>
+        <span class="stake-delta" id="stake-delta"></span>
+      </div>
+    </section>
+
+    <section class="summary glass" id="summary" hidden>
+      <p class="sum-title" id="sum-title"></p>
+      <div class="sum-score" id="sum-score"></div>
+      <p class="sum-sub"><span id="sum-sub"></span><br /><span id="sum-best" class="sum-best"></span></p>
+      <ol class="sum-list" id="sum-list"></ol>
+      <div class="result-actions">
+        <button class="btn ghost" id="btn-sum-home">Accueil</button>
+        <button class="btn ghost" id="btn-sum-share">Partager</button>
+        <button class="btn primary" id="btn-replay">Rejouer ↻</button>
+      </div>
+    </section>
+
+    <ol class="guesses" id="guesses"></ol>
+
+    <section class="player glass">
+      <div class="timeline-wrap" id="timeline-wrap" tabindex="0" role="slider" aria-label="Position dans l'extrait">
+        <div class="timeline" id="timeline">
+          <div class="timeline-unlocked" id="timeline-unlocked"></div>
+          <div class="timeline-fill" id="timeline-fill"></div>
+          <div class="timeline-marks" id="timeline-marks"></div>
+        </div>
+        <div class="timeline-thumb" id="timeline-thumb"></div>
+      </div>
+      <div class="timeline-labels"><span id="t-cur">0:00</span><span id="t-max">0:15</span></div>
+      <div class="player-row">
+        <div class="eq" id="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <button class="play-btn" id="btn-play" aria-label="Lecture" disabled>
+          <svg viewBox="0 0 24 24" id="ico-play"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+          <svg viewBox="0 0 24 24" id="ico-pause" hidden><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <p class="loading" id="loading">Chargement de l'extrait…</p>
+    </section>
+
+    <section class="guess-area" id="guess-area">
+      <div class="search">
+        <svg class="search-ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="text" id="guess-input" placeholder="Tape un titre ou un artiste…" autocomplete="off" spellcheck="false" />
+        <ul class="suggestions" id="suggestions" hidden></ul>
+      </div>
+      <div class="actions">
+        <button class="btn ghost" id="btn-skip">Passer</button>
+        <button class="btn primary" id="btn-submit" disabled>Valider</button>
+      </div>
+    </section>
+
+    <section class="result glass" id="result" hidden>
+      <p class="result-title" id="result-title"></p>
+      <div class="song-card">
+        <img id="r-art" alt="" />
+        <div>
+          <div class="r-name" id="r-name"></div>
+          <div class="r-artist" id="r-artist"></div>
+          <div class="r-year" id="r-year"></div>
+          <a id="r-link" target="_blank" rel="noopener">Écouter en entier ↗</a>
+        </div>
+      </div>
+      <div class="result-actions">
+        <button class="btn ghost" id="btn-share">Partager</button>
+        <button class="btn primary" id="btn-next">Chanson suivante</button>
+      </div>
+      <p class="countdown" id="countdown"></p>
+    </section>
+  </main>
+
+  <footer class="footer">Extraits audio fournis par l'API iTunes · Fait avec ♥</footer>
+
+  <dialog id="dlg-help">
+    <h2>Comment jouer</h2>
+    <ul>
+      <li>Écoute l'extrait, puis devine le <b>titre</b> de la chanson.</li>
+      <li>Tu as <b>6 essais</b>. À chaque erreur ou si tu passes, l'extrait s'allonge : 0,1 s → 0,5 s → 1 s → 2 s → 8 s → 15 s.</li>
+      <li>🟨 = bon artiste, mauvaise chanson. 🟥 = raté. ⬜ = passé.</li>
+      <li><b>Défi du jour</b> : une chanson par jour et par langue, la même pour tout le monde.</li>
+      <li><b>Partie libre</b> : choisis 5 manches, 10 manches ou illimité. Points : 10 000 à 0,1 s, 7 500 à 0,5 s, 5 000 à 1 s, 2 500 à 2 s, 1 000 à 8 s, 500 à 15 s.</li>
+      <li>Clique ou glisse sur la barre pour choisir le moment à écouter (dans la partie débloquée).</li>
+      <li>Astuce : <kbd>Espace</kbd> pour lecture / pause.</li>
+    </ul>
+    <form method="dialog"><button class="btn primary">C'est parti</button></form>
+  </dialog>
+
+  <dialog id="dlg-stats">
+    <h2>Statistiques</h2>
+    <p class="small" id="stats-scope"></p>
+    <div class="stats-grid" id="stats-grid"></div>
+    <h3>Répartition des essais</h3>
+    <div class="dist" id="dist"></div>
+    <form method="dialog"><button class="btn primary">Fermer</button></form>
+  </dialog>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <audio id="audio" preload="auto"></audio>
+  <script src="songs.js"></script>
+  <script src="app.js"></script>
+    <!-- Bouton « retour à la Ludothèque » : visible seulement si le jeu a été ouvert depuis le lanceur -->
+    <style>
+      .ludo-back { position: fixed; left: max(16px, env(safe-area-inset-left)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 35; display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .16); background: rgba(14, 12, 26, .78); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: #f5f3ff; font: 600 .85rem/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-decoration: none; box-shadow: 0 8px 24px -10px rgba(0, 0, 0, .6); opacity: .8; transition: opacity .2s, transform .2s, border-color .2s; }
+      .ludo-back:hover, .ludo-back:focus-visible { opacity: 1; transform: translateY(-2px); border-color: rgba(255, 255, 255, .4); }
+      .ludo-back:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+      @media (max-width: 560px) { .ludo-back span { display: none; } .ludo-back { padding: 10px 12px; } }
+    </style>
+    <script>
+      (() => {
+        const KEY = 'ludo:hub-port';
+        const url = new URL(location.href);
+        const port = url.searchParams.get('ludo');
+        if (port && /^\d+$/.test(port)) {
+          sessionStorage.setItem(KEY, port);
+          url.searchParams.delete('ludo');
+          history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+        }
+        const hub = sessionStorage.getItem(KEY);
+        if (!hub) return;
+        const a = document.createElement('a');
+        a.className = 'ludo-back';
+        a.href = `${location.protocol}//${location.hostname}:${hub}/`;
+        a.title = 'Revenir à la Ludothèque pour choisir un autre jeu';
+        a.innerHTML = '<b aria-hidden="true">←</b> 🕹️ <span>Ludothèque</span>';
+        a.setAttribute('aria-label', 'Revenir à la Ludothèque');
+        document.body.append(a);
+      })();
+    </script>
+  </body>
+</html>

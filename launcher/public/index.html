@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ludothèque — Choisissez votre jeu</title>
+  <meta name="theme-color" content="#0b0a14" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕹️</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+
+  <header class="hero">
+    <p class="eyebrow">🕹️ Ludothèque</p>
+    <h1>À quoi on joue&nbsp;<span>ce soir&nbsp;?</span></h1>
+    <p class="lead">Choisissez un jeu et c'est parti&nbsp;!</p>
+  </header>
+
+  <main>
+    <div class="filters" role="tablist" aria-label="Filtrer les jeux">
+      <button class="active" data-filter="all">Tous</button>
+      <button data-filter="multi">👥 Entre amis</button>
+      <button data-filter="solo">🎧 Solo</button>
+    </div>
+    <section class="grid" id="grid" aria-live="polite"></section>
+  </main>
+
+  <template id="card-tpl">
+    <article class="card">
+      <div class="banner"><span class="icon"></span><span class="status"></span></div>
+      <div class="body">
+        <h2 class="name"></h2>
+        <p class="tagline"></p>
+        <p class="desc"></p>
+        <ul class="chips"></ul>
+        <p class="error" hidden>Ce jeu est momentanément indisponible, réessayez dans un instant.</p>
+        <div class="actions">
+          <button class="play"><span class="spinner" aria-hidden="true"></span><span class="label">Jouer</span></button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
