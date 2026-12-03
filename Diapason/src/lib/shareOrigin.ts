@@ -13,7 +13,7 @@ export async function resolveShareOrigin(): Promise<string> {
   const { protocol, hostname, port, origin } = window.location;
   if (!isLocalhost(hostname)) return origin;
   try {
-    const res = await fetch('/api/lan');
+    const res = await fetch(`${import.meta.env.BASE_URL}api/lan`);
     const { addresses } = (await res.json()) as { addresses: string[] };
     if (addresses[0]) return `${protocol}//${addresses[0]}${port ? `:${port}` : ''}`;
   } catch {

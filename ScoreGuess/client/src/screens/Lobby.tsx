@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { MAX_PLAYERS, MIN_PLAYERS } from '../../../shared/constants.ts';
 import type { PublicRoomState } from '../../../shared/types.ts';
 import { PlayerChip } from '../components/common.tsx';
-import { actions, toast } from '../net/store.ts';
+import { actions, BASE, toast } from '../net/store.ts';
 import { SettingsEditor } from './Settings.tsx';
 
 export function Lobby({ room, meId }: { room: PublicRoomState; meId: string }) {
@@ -14,11 +14,11 @@ export function Lobby({ room, meId }: { room: PublicRoomState; meId: string }) {
   const [lanIp, setLanIp] = useState<string | null>(null);
   useEffect(() => {
     if (!isLocal) return;
-    fetch('/api/network').then((r) => r.json()).then((d: { ips: string[] }) => setLanIp(d.ips[0] ?? null)).catch(() => {});
+    fetch(`${BASE}/api/network`).then((r) => r.json()).then((d: { ips: string[] }) => setLanIp(d.ips[0] ?? null)).catch(() => {});
   }, [isLocal]);
   // Sur localhost, le lien d'invitation utilise l'IP de la machine pour être ouvrable par les autres
   const origin = isLocal && lanIp ? `${location.protocol}//${lanIp}${location.port ? `:${location.port}` : ''}` : location.origin;
-  const link = `${origin}/r/${room.code}`;
+  const link = `${origin}${BASE}/r/${room.code}`;
   const [starting, setStarting] = useState(false);
 
   const copy = async (text: string, what: string) => {

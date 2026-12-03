@@ -4,6 +4,14 @@ import type {
   Ack, ChatMessage, ClientToServerEvents, JoinResult, PrivateState, PublicRoomState, RoomSettings, ServerToClientEvents,
 } from '../../../shared/types.ts';
 
+/** Sous-chemin où le jeu est servi, sans « / » final (ex. « /scoreguess » derrière la Ludothèque, « » sinon). */
+export const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+/** Chemin de la page relatif au jeu (sans le sous-chemin), ex. « /r/ABCDE ». */
+export function appPath(pathname = location.pathname): string {
+  return pathname.startsWith(BASE) ? pathname.slice(BASE.length) || '/' : pathname;
+}
+
 type Status = 'connecting' | 'online' | 'offline';
 
 export interface Session {
@@ -38,7 +46,7 @@ function loadSession(): Session | null {
     const raw = localStorage.getItem(SESSION_KEY);
     const s = raw ? (JSON.parse(raw) as Session) : null;
     // Un lien d'invitation vers un autre salon prime sur la session mémorisée
-    const linked = location.pathname.match(/^\/r\/([A-Za-z0-9]+)/)?.[1]?.toUpperCase();
+    const linked = appPath().match(/^\/r\/([A-Za-z0-9]+)/)?.[1]?.toUpperCase();
     if (s && linked && linked !== s.code) return null;
     return s;
   } catch {
@@ -78,6 +86,7 @@ export const getStore = () => state;
 const SERVER_URL: string | undefined = import.meta.env.VITE_SERVER_URL || undefined;
 
 export const socket: Socket<ServerToClientEvents, ClientToServerEvents> = io(SERVER_URL as string, {
+  path: SERVER_URL ? '/socket.io' : `${import.meta.env.BASE_URL}socket.io`,
   transports: ['websocket', 'polling'],
   reconnectionDelayMax: 3000,
 });
@@ -133,7 +142,7 @@ export function toast(text: string, kind: Toast['kind'] = 'info') {
 }
 
 export function navigate(path: string) {
-  if (location.pathname !== path) history.pushState(null, '', path);
+  if (location.pathname !== BASE + path) history.pushState(null, '', BASE + path);
 }
 
 function onJoined(r: Ack<JoinResult>, name: string): boolean {

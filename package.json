@@ -8,6 +8,7 @@
     "node": ">=23.6"
   },
   "scripts": {
+    "build": "node launcher/build.mjs",
     "start": "node launcher/server.mjs"
   }
 }

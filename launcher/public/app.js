@@ -8,10 +8,9 @@ let pending = null;
 let pollTimer = null;
 const cards = new Map();
 
-// `?ludo=<port>` permet au jeu d'afficher un bouton de retour vers cette page.
-const hubPort = location.port || (location.protocol === 'https:' ? '443' : '80');
-const gameUrl = (g) =>
-  `${g.type === 'static' ? g.path : `${location.protocol}//${location.hostname}:${g.port}/`}?ludo=${hubPort}`;
+// Chaque jeu est servi par le lanceur sous `/<id>/`.
+// `?ludo=1` permet au jeu d'afficher un bouton de retour vers cette page.
+const gameUrl = (g) => `${g.path}?ludo=1`;
 const isSolo = (g) => /solo/i.test(g.players);
 
 async function load() {

@@ -1,6 +1,6 @@
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import { Chat, ConnectionBanner, Toasts } from './components/common.tsx';
-import { actions, useStore } from './net/store.ts';
+import { actions, appPath, BASE, useStore } from './net/store.ts';
 import { CreateRoom } from './screens/CreateRoom.tsx';
 import { End } from './screens/End.tsx';
 import { Home } from './screens/Home.tsx';
@@ -17,7 +17,7 @@ function usePath() {
       history.pushState = function (...args) { push.apply(this, args); cb(); };
       return () => { window.removeEventListener('popstate', cb); history.pushState = push; };
     },
-    () => location.pathname,
+    () => appPath(),
   );
 }
 
@@ -40,7 +40,7 @@ export function App() {
   const inGame = room && me && room.players.some((p) => p.id === me.playerId);
 
   useEffect(() => {
-    if (inGame && path !== `/r/${room.code}`) history.replaceState(null, '', `/r/${room.code}`);
+    if (inGame && path !== `/r/${room.code}`) history.replaceState(null, '', `${BASE}/r/${room.code}`);
   }, [inGame, path, room?.code]);
   useEffect(() => { if (inGame) setCreating(false); }, [inGame]);
 

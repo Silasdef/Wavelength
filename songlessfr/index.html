@@ -206,7 +206,7 @@
         if (!hub) return;
         const a = document.createElement('a');
         a.className = 'ludo-back';
-        a.href = `${location.protocol}//${location.hostname}:${hub}/`;
+        a.href = '/'; // les jeux sont servis sur la même adresse que la Ludothèque
         a.title = 'Revenir à la Ludothèque pour choisir un autre jeu';
         a.innerHTML = '<b aria-hidden="true">←</b> 🕹️ <span>Ludothèque</span>';
         a.setAttribute('aria-label', 'Revenir à la Ludothèque');

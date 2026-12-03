@@ -1,21 +1,21 @@
 /**
- * Lanceur de la ludothèque : sert la page d'accueil et démarre les jeux à la demande.
+ * Lanceur de la ludothèque : sert la page d'accueil, prépare et démarre les jeux,
+ * et relaie chaque jeu sous `/<id>/` (HTTP et WebSocket) pour que tout passe par un seul port.
  * Aucune dépendance — uniquement les modules natifs de Node.
  */
 import { spawn } from 'node:child_process';
-import { existsSync, statSync, readdirSync, createReadStream } from 'node:fs';
-import { createServer } from 'node:http';
+import { existsSync, statSync, createReadStream } from 'node:fs';
+import { createServer, request as httpRequest } from 'node:http';
 import { connect } from 'node:net';
 import { networkInterfaces } from 'node:os';
-import { dirname, extname, join, normalize, resolve, sep } from 'node:path';
+import { dirname, extname, join, normalize, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GAMES } from './games.mjs';
+import { ROOT, build, gameDir, install, needsBuild, needsInstall } from './prepare.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
-const ROOT = resolve(HERE, '..');
 const PUBLIC = join(HERE, 'public');
 const PORT = Number(process.env.PORT ?? 3000);
-const NPM = process.platform === 'win32' ? 'npm.cmd' : 'npm';
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -57,37 +57,6 @@ function portOpen(port) {
   });
 }
 
-function run(id, cmd, args, cwd, env = {}) {
-  return new Promise((ok, ko) => {
-    pushLog(id, `$ ${cmd} ${args.join(' ')}`);
-    const child = spawn(cmd, args, { cwd, env: { ...process.env, ...env }, stdio: ['ignore', 'pipe', 'pipe'] });
-    child.stdout.on('data', (d) => pushLog(id, d));
-    child.stderr.on('data', (d) => pushLog(id, d));
-    child.on('error', ko);
-    child.on('exit', (code) => (code === 0 ? ok() : ko(new Error(`« ${cmd} ${args.join(' ')} » a échoué (code ${code})`))));
-  });
-}
-
-/** Date de modification la plus récente parmi les sources (récursif, hors node_modules). */
-function newestMtime(path) {
-  if (!existsSync(path)) return 0;
-  const st = statSync(path);
-  if (!st.isDirectory()) return st.mtimeMs;
-  let max = st.mtimeMs;
-  for (const entry of readdirSync(path)) {
-    if (entry === 'node_modules' || entry.startsWith('.')) continue;
-    max = Math.max(max, newestMtime(join(path, entry)));
-  }
-  return max;
-}
-
-function needsBuild(game, cwd) {
-  const built = join(cwd, 'dist', 'index.html');
-  if (!existsSync(built)) return true;
-  const builtAt = statSync(built).mtimeMs;
-  return game.sources.some((src) => newestMtime(join(cwd, src)) > builtAt);
-}
-
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /**
@@ -96,7 +65,8 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
  */
 async function superviseGame(game) {
   const s = state.get(game.id);
-  const cwd = join(ROOT, game.dir);
+  const cwd = gameDir(game);
+  const opts = { log: (chunk) => pushLog(game.id, chunk) };
   let delay = 2000;
 
   for (;;) {
@@ -108,13 +78,13 @@ async function superviseGame(game) {
         while (await portOpen(game.port)) await sleep(5000);
         continue;
       }
-      if (!existsSync(join(cwd, 'node_modules'))) {
+      if (needsInstall(game)) {
         s.status = 'preparing';
-        await run(game.id, NPM, ['install', '--no-audit', '--no-fund'], cwd);
+        await install(game, opts);
       }
-      if (needsBuild(game, cwd)) {
+      if (needsBuild(game)) {
         s.status = 'preparing';
-        await run(game.id, NPM, ['run', 'build'], cwd);
+        await build(game, opts);
       }
 
       s.status = 'preparing';
@@ -157,7 +127,6 @@ function publicGames() {
   return GAMES.map((g) => ({
     id: g.id,
     type: g.type,
-    port: g.port,
     name: g.name,
     tagline: g.tagline,
     description: g.description,
@@ -166,7 +135,7 @@ function publicGames() {
     icon: g.icon,
     colors: g.colors,
     status: state.get(g.id).status,
-    path: g.type === 'static' ? `/${g.id}/` : undefined,
+    path: `/${g.id}/`,
   }));
 }
 
@@ -202,12 +171,81 @@ function notFound(res) {
   res.end('Introuvable');
 }
 
+/* ------------------------------------------------------------------ */
+/* Relais vers les jeux avec serveur                                   */
+/* ------------------------------------------------------------------ */
+
+/** Jeu « node » visé par une URL brute (`/diapason/...`), et l'URL à transmettre au jeu (sans le préfixe). */
+function matchNodeGame(rawUrl) {
+  for (const g of GAMES) {
+    if (g.type !== 'node') continue;
+    const prefix = `/${g.id}`;
+    if (rawUrl === prefix || rawUrl.startsWith(`${prefix}/`) || rawUrl.startsWith(`${prefix}?`)) {
+      return { game: g, prefix, rest: rawUrl.slice(prefix.length) };
+    }
+  }
+  return null;
+}
+
+function unavailable(res, game) {
+  res.writeHead(503, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'retry-after': '3' });
+  res.end(`<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="3"><title>${game.name}</title>
+<body style="font-family:system-ui;background:#0e0c1a;color:#f5f3ff;display:grid;place-items:center;height:100vh;margin:0">
+<p>${game.icon} ${game.name} se prépare… la page se recharge toute seule. <a href="/" style="color:#a78bfa">Retour</a></p>`);
+}
+
+function proxyHttp(req, res, { game, rest }) {
+  const upstream = httpRequest(
+    {
+      host: '127.0.0.1',
+      port: game.port,
+      method: req.method,
+      path: rest,
+      headers: { ...req.headers, 'x-forwarded-prefix': `/${game.id}` },
+    },
+    (up) => {
+      res.writeHead(up.statusCode ?? 502, up.headers);
+      up.pipe(res);
+    },
+  );
+  upstream.on('error', () => {
+    if (!res.headersSent) unavailable(res, game);
+    else res.destroy();
+  });
+  req.pipe(upstream);
+}
+
+/** WebSocket (Socket.IO) : on rejoue la requête d'upgrade vers le jeu puis on relie les deux connexions. */
+function proxyUpgrade(req, socket, head) {
+  const match = matchNodeGame(req.url ?? '');
+  if (!match) return socket.destroy();
+  const upstream = connect(match.game.port, '127.0.0.1', () => {
+    let raw = `${req.method} ${match.rest || '/'} HTTP/${req.httpVersion}\r\n`;
+    for (let i = 0; i < req.rawHeaders.length; i += 2) raw += `${req.rawHeaders[i]}: ${req.rawHeaders[i + 1]}\r\n`;
+    upstream.write(`${raw}\r\n`);
+    if (head?.length) upstream.write(head);
+    upstream.pipe(socket);
+    socket.pipe(upstream);
+  });
+  upstream.on('error', () => socket.destroy());
+  socket.on('error', () => upstream.destroy());
+}
+
 const server = createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x');
   const path = decodeURIComponent(url.pathname);
 
   if (path === '/api/games' && req.method === 'GET') {
     return sendJson(res, 200, { games: publicGames() });
+  }
+
+  const nodeGame = matchNodeGame(req.url);
+  if (nodeGame) {
+    if (url.pathname === nodeGame.prefix) {
+      res.writeHead(301, { location: `${nodeGame.prefix}/${url.search}` });
+      return res.end();
+    }
+    return proxyHttp(req, res, nodeGame);
   }
 
   const staticGame = GAMES.find((g) => g.type === 'static' && (path === `/${g.id}` || path.startsWith(`/${g.id}/`)));
@@ -225,6 +263,8 @@ function shutdown() {
 }
 process.on('SIGINT', shutdown);
 process.on('SIGTERM', shutdown);
+
+server.on('upgrade', proxyUpgrade);
 
 server.on('error', (err) => {
   if (err.code === 'EADDRINUSE') {
