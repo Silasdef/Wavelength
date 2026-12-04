@@ -19,6 +19,15 @@ import culture from './data/culture.ts';
 import absurde from './data/absurde.ts';
 import quotidien from './data/quotidien.ts';
 import relations from './data/relations.ts';
+import animaux from './data/animaux.ts';
+import fantastique from './data/fantastique.ts';
+import musique from './data/musique.ts';
+import sport from './data/sport.ts';
+import ecole from './data/ecole.ts';
+import internet from './data/internet.ts';
+import voyage from './data/voyage.ts';
+import soiree from './data/soiree.ts';
+import dilemmes from './data/dilemmes.ts';
 
 export { CATEGORIES, CATEGORY_IDS, getCategory } from './categories.ts';
 
@@ -37,6 +46,15 @@ const REGISTRY: Record<CategoryId, readonly ThemePair[]> = {
   absurde,
   quotidien,
   relations,
+  animaux,
+  fantastique,
+  musique,
+  sport,
+  ecole,
+  internet,
+  voyage,
+  soiree,
+  dilemmes,
 };
 
 function slug(text: string): string {

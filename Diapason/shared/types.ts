@@ -17,7 +17,16 @@ export type CategoryId =
   | 'culture'
   | 'absurde'
   | 'quotidien'
-  | 'relations';
+  | 'relations'
+  | 'animaux'
+  | 'fantastique'
+  | 'musique'
+  | 'sport'
+  | 'ecole'
+  | 'internet'
+  | 'voyage'
+  | 'soiree'
+  | 'dilemmes';
 
 export interface Category {
   id: CategoryId;

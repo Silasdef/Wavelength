@@ -1,0 +1,33 @@
+import type { ThemePair } from './types.ts';
+
+/** Situations hypothétiques : « Et si… ». */
+export default [
+  ['Pire chose à entendre de son médecin', 'Meilleure chose à entendre de son médecin'],
+  ['Pire chose à entendre de son patron', 'Meilleure chose à entendre de son patron'],
+  ['Pire chose à entendre d’un pilote d’avion', 'Meilleure chose à entendre d’un pilote d’avion'],
+  ['Pire chose à entendre d’un coiffeur', 'Meilleure chose à entendre d’un coiffeur'],
+  ['Pire chose à découvrir dans son grenier', 'Meilleure chose à découvrir dans son grenier'],
+  ['Pire chose à recevoir par la poste', 'Meilleure chose à recevoir par la poste'],
+  ['Pire chose à gagner à la loterie', 'Meilleure chose à gagner à la loterie'],
+  ['Pire chose à avoir en double', 'Meilleure chose à avoir en double'],
+  ['Pire objet pour vivre seul dans la forêt', 'Meilleur objet pour vivre seul dans la forêt'],
+  ['Pire personne coincée avec soi dans un ascenseur', 'Meilleure personne coincée avec soi dans un ascenseur'],
+  ['Pire célébrité comme voisin', 'Meilleure célébrité comme voisin'],
+  ['Pire célébrité comme parent', 'Meilleure célébrité comme parent'],
+  ['Pire personnage de fiction comme coloc', 'Meilleur personnage de fiction comme coloc'],
+  ['Pire talent à avoir du jour au lendemain', 'Meilleur talent à avoir du jour au lendemain'],
+  ['Pire objet pour se défendre', 'Meilleur objet pour se défendre'],
+  ['Pire objet à transformer en lit', 'Meilleur objet à transformer en lit'],
+  ['Pire chose à manger pendant un an', 'Meilleure chose à manger pendant un an'],
+  ['Pire chose à revivre en boucle', 'Meilleure chose à revivre en boucle'],
+  ['Chose à laquelle on renoncerait facilement', 'Chose à laquelle on ne renoncerait jamais'],
+  ['Pire métier pour un vampire', 'Meilleur métier pour un vampire'],
+  ['Pire métier pour un fantôme', 'Meilleur métier pour un fantôme'],
+  ['Pire objet à ramener d’une île déserte', 'Meilleur objet à ramener d’une île déserte'],
+  ['Pire chose à dire en premier à un alien', 'Meilleure chose à dire en premier à un alien'],
+  ['Pire objet pour faire de la musique', 'Meilleur objet pour faire de la musique'],
+  ['Pire endroit pour passer la nuit', 'Meilleur endroit pour passer la nuit'],
+  ['Pire chose à crier dans un mégaphone', 'Meilleure chose à crier dans un mégaphone'],
+  ['Pire objet pour éteindre un incendie', 'Meilleur objet pour éteindre un incendie'],
+  ['Pire chose à transporter dans ses poches', 'Meilleure chose à transporter dans ses poches'],
+] satisfies ThemePair[];
